@@ -300,7 +300,7 @@ export default function MobileNavbar() {
           </Typography>
         </Box>
 
-        {/* Add Jobs */}
+        {/* Add Jobs */} {authState.user?.user?.role == "recruiter" && (
         <Box
         onClick={()=>{setOpenModal(true)}}
           sx={{
@@ -348,10 +348,12 @@ export default function MobileNavbar() {
               ></path>
             </g>
           </svg>
-          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem" }}>
+          <Typography sx={{fontFamily: "monospace",
+              fontSize: "0.8rem",
+              }}>
             Add Jobs
           </Typography>
-        </Box>
+        </Box>)}
 
         {/* My Jobs */}
          {authState.user?.user?.role == "recruiter" && (
@@ -406,8 +408,46 @@ export default function MobileNavbar() {
             </g>
           </svg>
 
-          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem" }}>
+          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem",color: currentTab == "My_Jobs" ? "#b611b9": "#000000" , }}>
             My Jobs
+          </Typography>
+        </Box>)}
+
+        {/* My Jobs */}
+         {authState.user?.user?.role !== "recruiter" && (
+        <Box
+          sx={{
+        
+
+            
+            display: "flex",
+
+            alignItems: "center",
+            flexDirection: "column",
+            gap: 0.5,cursor:"pointer", scale: currentTab == "Saved" ? 1.2: 1,transition:"0.3s"
+          }}
+          onClick={() => navigate("/Dashboard/Saved")}
+        >
+          <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 10 10"
+                  id="Bookmark--Streamline-Micro"
+                  height="28"
+                  width="28"
+                >
+                  <desc>
+                    Bookmark Streamline Icon: https://streamlinehq.com
+                  </desc>
+                  <path
+                    fill={currentTab == "Saved" ? "#b611b9": "#000000" }
+                    d="M7.5 0h-5A1.5 1.5 0 0 0 1 1.5v8a0.5 0.5 0 0 0 0.791 0.407l3.064 -2.189a0.249 0.249 0 0 1 0.29 0l3.064 2.189A0.5 0.5 0 0 0 9 9.5v-8A1.5 1.5 0 0 0 7.5 0"
+                    stroke-width="1"
+                  ></path>
+                </svg>
+
+          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem",color: currentTab == "Saved" ? "#b611b9": "#000000" , }}>
+            Save Jobs
           </Typography>
         </Box>)}
 
@@ -473,7 +513,8 @@ export default function MobileNavbar() {
               stroke-width="1"
             ></path>
           </svg>
-          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem" }}>
+
+          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem",color: currentTab == "Applications" ? "#b611b9": "#000000" }}>
             Apply
           </Typography>
         </Box>
