@@ -1,18 +1,8 @@
-import {
-  Box,
-  Typography,
-  Avatar,
-  IconButton,
-  Drawer,
- 
-} from "@mui/material";
-import logoTitle from "../../../../assets/Logo/logo.png";
-import KeyboardArrowRightIcon from "@mui/icons-material/KeyboardArrowRight";
-
+import { Box } from "@mui/material";
 
 
 import { Button } from "@mui/material";
-import MainList from "./mainList";
+
 import { useContext, useState } from "react";
 
 import EditInfoModal from "./Edit Profile Info/EditInfoModal";
@@ -33,7 +23,7 @@ export default function JobSeekerProfileMobile() {
 
   const [open, setOpen] = useState(false);
   const [openModal, setOpenModal] = useState(false);
-  const [section , setSection] = useState("Profile")
+  const [section, setSection] = useState("Profile");
 
   const onClose = () => {
     setOpen(false);
@@ -51,8 +41,8 @@ export default function JobSeekerProfileMobile() {
           flexDirection: "column",
         }}
       >
-       {/* Header */}
-                <Navbar/>
+        {/* Header */}
+        <Navbar />
 
         {/* Content */}
         <Box
@@ -93,7 +83,6 @@ export default function JobSeekerProfileMobile() {
               }}
             >
               <UploadProfilePhoto />
-              
 
               {/* open edit info modal */}
               <Button
@@ -136,7 +125,12 @@ export default function JobSeekerProfileMobile() {
               </Button>
 
               {/* modal edit info */}
-              <EditInfoModal setOpen={setOpenModal} open={openModal} section={section} setSection={setSection} />
+              <EditInfoModal
+                setOpen={setOpenModal}
+                open={openModal}
+                section={section}
+                setSection={setSection}
+              />
             </Box>
           </Box>
 
@@ -146,28 +140,48 @@ export default function JobSeekerProfileMobile() {
             <Info state={state} />
 
             {/* more info */}
-            <More_Info state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <More_Info
+              state={state}
+              setSection={setSection}
+              setOpenModal={setOpenModal}
+            />
 
             {/* About me */}
-            <About_Me state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <About_Me
+              state={state}
+              setSection={setSection}
+              setOpenModal={setOpenModal}
+            />
 
             {/* Experience */}
-            <Experience state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <Experience
+              state={state}
+              setSection={setSection}
+              setOpenModal={setOpenModal}
+            />
 
             {/* Education */}
-            <Education state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <Education
+              state={state}
+              setSection={setSection}
+              setOpenModal={setOpenModal}
+            />
 
             {/* Social Links */}
-            <Social_Links state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <Social_Links
+              state={state}
+              setSection={setSection}
+              setOpenModal={setOpenModal}
+            />
 
             {/* Skills */}
-            <Skills state={state} setSection={setSection} setOpenModal={setOpenModal}/>
-
+            <Skills
+              state={state}
+              setSection={setSection}
+              setOpenModal={setOpenModal}
+            />
           </Box>
-
-        </Box> 
-
-
+        </Box>
       </Box>
     </>
   );
