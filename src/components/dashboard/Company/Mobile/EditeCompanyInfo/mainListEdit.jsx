@@ -557,7 +557,7 @@ export default function MainListEdit({
               }}
               sx={{
                 width: "100%",
-                height: "4.2rem",
+                height: "3rem",
                 bgcolor: "#ef474780",
                 borderRadius: "8px",
                 display: "flex",
@@ -587,7 +587,7 @@ export default function MainListEdit({
                 fill="none"
                 viewBox="0 0 48 48"
                 id="Trash-Outline--Streamline-Ionic-Outline"
-                height="28"
+                height="22"
                 width="30"
               >
                 <desc>
