@@ -13,38 +13,28 @@ import { useJob } from "../../../../logic/context/JobContext";
 export default function MobileNavbar() {
   const { ...state } = useContext(ProfileContext);
 
-    
-  
-
   const [open, setOpen] = useState(false);
-  const {  setOpenModal } = useJob();
- 
-
-
+  const { setOpenModal } = useJob();
 
   const onClose = () => {
     setOpen(false);
     setOpenModal(false);
-    
   };
 
- 
-  
-    const { ...authState } = useAuth();
-  
-    const navigate = useNavigate();
-  
-    const location = useLocation();
+  const { ...authState } = useAuth();
 
-  
-    const currentTab =
-      {
-        "/Dashboard/Jobs": "Jobs",
-        "/Dashboard/Companies": "Companies",
-        "/Dashboard/Saved": "Saved",
-        "/Dashboard/My_Jobs": "My_Jobs",
-        "/Dashboard/Applications": "Applications"   
-      }[location.pathname] ?? null;
+  const navigate = useNavigate();
+
+  const location = useLocation();
+
+  const currentTab =
+    {
+      "/Dashboard/Jobs": "Jobs",
+      "/Dashboard/Companies": "Companies",
+      "/Dashboard/Saved": "Saved",
+      "/Dashboard/My_Jobs": "My_Jobs",
+      "/Dashboard/Applications": "Applications",
+    }[location.pathname] ?? null;
 
   return (
     <>
@@ -59,7 +49,7 @@ export default function MobileNavbar() {
           px: 2,
           boxSizing: "border-box",
           borderRadius: "18px",
-          bgcolor:"#f0d0f8dc"
+          bgcolor: "#f0d0f8dc",
         }}
       >
         <IconButton
@@ -155,20 +145,20 @@ export default function MobileNavbar() {
           position: "absolute",
           bottom: 0,
           zIndex: "1",
-          backdropFilter:"blur(3px)"
+          backdropFilter: "blur(3px)",
         }}
       >
         {/* Home */}
         <Box
           sx={{
-            
-
             display: "flex",
 
             alignItems: "center",
             flexDirection: "column",
-            gap: 0.5,cursor:"pointer",
-            scale: currentTab == "Jobs" ? 1.2: 1,transition:"0.3s"
+            gap: 0.5,
+            cursor: "pointer",
+            scale: currentTab == "Jobs" ? 1.2 : 1,
+            transition: "0.3s",
           }}
           onClick={() => navigate("/Dashboard/Jobs")}
         >
@@ -183,7 +173,7 @@ export default function MobileNavbar() {
             <g id="home-1--home-house-roof-shelter">
               <path
                 id="Vector 705"
-                stroke={currentTab == "Jobs" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Jobs" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="M26.8148 4.15979c7.2347 3.21132 12.7189 7.42931 15.5541 9.86701 1.4328 1.232 2.2317 3.0051 2.3306 4.8921C44.8354 21.5103 45 25.5652 45 30c0 3.4116 -0.0974 6.7062 -0.2042 9.293 -0.1239 3.0011 -2.5102 5.3682 -5.5121 5.4707 -3.4603 0.1181 -8.5948 0.2363 -15.2836 0.2363 -6.6889 0 -11.8234 -0.1182 -15.28377 -0.2363 -3.00187 -0.1025 -5.38809 -2.4695 -5.51204 -5.4706C3.09745 36.7063 3 33.4116 3 30c0 -4.4348 0.16468 -8.4898 0.30058 -11.0812 0.09897 -1.887 0.89784 -3.66 2.33063 -4.8919 2.83511 -2.4377 8.31939 -6.65576 15.55409 -9.86711 1.7913 -0.79509 3.8383 -0.79509 5.6295 0Z"
@@ -191,7 +181,7 @@ export default function MobileNavbar() {
               ></path>
               <path
                 id="Vector 1068"
-                stroke={currentTab == "Jobs" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Jobs" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="m16 38 16 0"
@@ -199,23 +189,27 @@ export default function MobileNavbar() {
               ></path>
             </g>
           </svg>
-          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem" }}>
+          <Typography
+            sx={{
+              fontFamily: "monospace",
+              fontSize: "0.8rem",
+              color: currentTab == "Jobs" ? "#b611b9" : "#000000",
+            }}
+          >
             Home
           </Typography>
         </Box>
-
         {/* Companies */}
         <Box
           sx={{
-       
-
             display: "flex",
 
             alignItems: "center",
             flexDirection: "column",
             gap: 0.5,
-            scale: currentTab == "Companies" ? 1.2: 1,
-            cursor:"pointer",transition:"0.3s"
+            scale: currentTab == "Companies" ? 1.2 : 1,
+            cursor: "pointer",
+            transition: "0.3s",
           }}
           onClick={() => navigate("/Dashboard/Companies")}
         >
@@ -233,7 +227,7 @@ export default function MobileNavbar() {
             <g id="building-office--travel-places-building-office">
               <path
                 id="Rectangle 57"
-                stroke= {currentTab == "Companies" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Companies" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="M28.61 3.492a5.37 5.37 0 0 1 4.899 4.995C33.748 11.807 34 16.973 34 24c0 8.605 -0.189 14.836 -0.324 18.182A2.939 2.939 0 0 1 30.722 45L18.5 45 6.288 45a2.948 2.948 0 0 1 -2.96 -2.83C3.193 38.746 3 32.383 3 24c0 -6.858 0.258 -12.082 0.5 -15.467a5.417 5.417 0 0 1 4.933 -5.045C11.098 3.242 14.689 3 18.5 3c3.831 0 7.44 0.244 10.11 0.492Z"
@@ -241,7 +235,7 @@ export default function MobileNavbar() {
               ></path>
               <path
                 id="Subtract"
-                stroke={currentTab == "Companies" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Companies" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="m30.722 45 11.07 0a2.957 2.957 0 0 0 2.968 -2.836c0.106 -2.688 0.24 -7 0.24 -11.664 0 -3.563 -0.156 -6.775 -0.325 -9.202 -0.188 -2.72 -2.296 -4.858 -5.017 -5.047a103.875 103.875 0 0 0 -5.775 -0.241"
@@ -249,7 +243,7 @@ export default function MobileNavbar() {
               ></path>
               <path
                 id="Intersect"
-                stroke={currentTab == "Companies" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Companies" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="m23.416 45 0.006 -0.105c0.043 -1.1 0.078 -2.677 0.078 -4.895 0 -2.218 -0.035 -3.795 -0.078 -4.895 -0.059 -1.488 -0.89 -2.746 -2.365 -2.95A18.78 18.78 0 0 0 18.5 32a18.78 18.78 0 0 0 -2.557 0.155c-1.475 0.204 -2.306 1.462 -2.365 2.95 -0.043 1.1 -0.078 2.677 -0.078 4.895a126.983 126.983 0 0 0 0.084 5"
@@ -257,7 +251,7 @@ export default function MobileNavbar() {
               ></path>
               <path
                 id="Vector 860"
-                stroke={currentTab == "Companies" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Companies" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="M13 12v2"
@@ -265,7 +259,7 @@ export default function MobileNavbar() {
               ></path>
               <path
                 id="Vector 862"
-                stroke={currentTab == "Companies" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Companies" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="M13 23v2"
@@ -273,7 +267,7 @@ export default function MobileNavbar() {
               ></path>
               <path
                 id="Vector 861"
-                stroke={currentTab == "Companies" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Companies" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="M24 12v2"
@@ -281,7 +275,7 @@ export default function MobileNavbar() {
               ></path>
               <path
                 id="Vector 863"
-                stroke={currentTab == "Companies" ? "#b611b9": "#000000" }
+                stroke={currentTab == "Companies" ? "#b611b9" : "#000000"}
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 d="M24 23v2"
@@ -293,172 +287,187 @@ export default function MobileNavbar() {
             sx={{
               fontFamily: "monospace",
               fontSize: "0.8rem",
-              color: currentTab == "Companies" ? "#b611b9": "#000000" ,
+              color: currentTab == "Companies" ? "#b611b9" : "#000000",
             }}
           >
             Companies
           </Typography>
         </Box>
+        {/* Add Jobs */}{" "}
+        {authState.user?.user?.role == "recruiter" && (
+          <Box
+            onClick={() => {
+              setOpenModal(true);
+            }}
+            sx={{
+              display: "flex",
+              alignItems: "center",
+              flexDirection: "column",
+              gap: 0.5,
+              cursor: "pointer",
+              transition: "0.3s",
+            }}
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 14 14"
+              id="Add-Square--Streamline-Core"
+              height="28"
+              width="28"
+            >
+              <desc>Add Square Streamline Icon: https://streamlinehq.com</desc>
+              <g id="add-square--square-remove-cross-buttons-add-plus-button-+-mathematics-math">
+                <path
+                  id="Vector"
+                  stroke="#000000"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M7 4v6"
+                  stroke-width="0.5"
+                ></path>
+                <path
+                  id="Vector_2"
+                  stroke="#000000"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M4 7h6"
+                  stroke-width="0.5"
+                ></path>
+                <path
+                  id="Vector_3"
+                  stroke="#000000"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M10.5 0.5h-7c-1.65685 0 -3 1.34315 -3 3v7c0 1.6569 1.34315 3 3 3h7c1.6569 0 3 -1.3431 3 -3v-7c0 -1.65685 -1.3431 -3 -3 -3Z"
+                  stroke-width="0.7"
+                ></path>
+              </g>
+            </svg>
+            <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem" }}>
+              Add Jobs
+            </Typography>
+          </Box>
+        )}
+        {/* My Jobs */}
+        {authState.user?.user?.role == "recruiter" && (
+          <Box
+            sx={{
+              display: "flex",
 
-        {/* Add Jobs */} {authState.user?.user?.role == "recruiter" && (
+              alignItems: "center",
+              flexDirection: "column",
+              gap: 0.5,
+              cursor: "pointer",
+              scale: currentTab == "My_Jobs" ? 1.2 : 1,
+              transition: "0.3s",
+            }}
+            onClick={() => navigate("/Dashboard/My_Jobs")}
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 14 14"
+              id="Bag-Suitcase-4--Streamline-Flex"
+              height="28"
+              width="28"
+            >
+              <desc>
+                Bag Suitcase 4 Streamline Icon: https://streamlinehq.com
+              </desc>
+              <g id="bag-suitcase-4--product-business-briefcase">
+                <path
+                  id="Intersect"
+                  stroke={currentTab == "My_Jobs" ? "#b611b9" : "#000000"}
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M7.00023 3.63989c-1.47511 0 -3.01706 0 -4.30967 0.23102 -0.61959 0.11073 -1.10769 0.58388 -1.24071 1.19907 -0.20962 0.96937 -0.20962 1.87358 -0.20962 3.24991 0 1.37634 0 2.28051 0.20962 3.24991 0.13302 0.6152 0.62112 1.0883 1.24071 1.1991 1.29261 0.231 2.83456 0.231 4.30967 0.231 1.47512 0 3.01707 0 4.30967 -0.231 0.6196 -0.1108 1.1077 -0.5839 1.2407 -1.1991 0.2096 -0.9694 0.2096 -1.87357 0.2096 -3.24991 0 -1.37633 0 -2.28054 -0.2096 -3.24991 -0.133 -0.61519 -0.6211 -1.08834 -1.2407 -1.19907 -1.2926 -0.23102 -2.83455 -0.23102 -4.30967 -0.23102Z"
+                  stroke-width="0.6"
+                ></path>
+                <path
+                  id="Vector 194"
+                  stroke={currentTab == "My_Jobs" ? "#b611b9" : "#000000"}
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M4.59961 3.64V3c0 -1.10457 0.89543 -2 2 -2h0.8c1.10457 0 2 0.89543 2 2v0.64"
+                  stroke-width="0.6"
+                ></path>
+                <path
+                  id="Vector 2184"
+                  stroke={currentTab == "My_Jobs" ? "#b611b9" : "#000000"}
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M1.24707 7 6.3703 8.71027c0.41105 0.13722 0.85555 0.13722 1.2666 0L12.7601 7"
+                  stroke-width="0.6"
+                ></path>
+              </g>
+            </svg>
+
+            <Typography
+              sx={{
+                fontFamily: "monospace",
+                fontSize: "0.8rem",
+                color: currentTab == "My_Jobs" ? "#b611b9" : "#000000",
+              }}
+            >
+              My Jobs
+            </Typography>
+          </Box>
+        )}
+        {/* My Jobs */}
+        {authState.user?.user?.role !== "recruiter" && (
+          <Box
+            sx={{
+              display: "flex",
+
+              alignItems: "center",
+              flexDirection: "column",
+              gap: 0.5,
+              cursor: "pointer",
+              scale: currentTab == "Saved" ? 1.2 : 1,
+              transition: "0.3s",
+            }}
+            onClick={() => navigate("/Dashboard/Saved")}
+          >
+            <svg
+              viewBox="-0.5 -0.5 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              id="Bookmark--Streamline-Iconoir"
+              height="28"
+              width="28"
+            >
+              <desc>Bookmark Streamline Icon: https://streamlinehq.com</desc>
+              <path
+                d="M2.2230625 14.284625V2.2230625c0 -0.8326875 0.6750625 -1.5076875 1.5076875 -1.5076875h7.5385c0.8326875 0 1.5076875 0.675 1.5076875 1.5076875v12.0615625l-4.461625 -2.8681875000000003c-0.496625 -0.3193125 -1.1339375 -0.3193125 -1.6305625000000001 0l-4.4616875 2.8681875000000003Z"
+                stroke={currentTab == "Saved" ? "#b611b9" : "#000000"}
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="0.8"
+              ></path>
+            </svg>
+
+            <Typography
+              sx={{
+                fontFamily: "monospace",
+                fontSize: "0.8rem",
+                color: currentTab == "Saved" ? "#b611b9" : "#000000",
+              }}
+            >
+              Save Jobs
+            </Typography>
+          </Box>
+        )}
+        {/* Apply */}
         <Box
-        onClick={()=>{setOpenModal(true)}}
           sx={{
-           
             display: "flex",
             alignItems: "center",
             flexDirection: "column",
             gap: 0.5,
-            cursor:"pointer",transition:"0.3s"
-          }}
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 14 14"
-            id="Add-Square--Streamline-Core"
-            height="28"
-            width="28"
-          >
-            <desc>Add Square Streamline Icon: https://streamlinehq.com</desc>
-            <g id="add-square--square-remove-cross-buttons-add-plus-button-+-mathematics-math">
-              <path
-                id="Vector"
-                stroke="#000000"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M7 4v6"
-                stroke-width="0.5"
-              ></path>
-              <path
-                id="Vector_2"
-                stroke="#000000"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M4 7h6"
-                stroke-width="0.5"
-              ></path>
-              <path
-                id="Vector_3"
-                stroke="#000000"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M10.5 0.5h-7c-1.65685 0 -3 1.34315 -3 3v7c0 1.6569 1.34315 3 3 3h7c1.6569 0 3 -1.3431 3 -3v-7c0 -1.65685 -1.3431 -3 -3 -3Z"
-                stroke-width="0.7"
-              ></path>
-            </g>
-          </svg>
-          <Typography sx={{fontFamily: "monospace",
-              fontSize: "0.8rem",
-              }}>
-            Add Jobs
-          </Typography>
-        </Box>)}
-
-        {/* My Jobs */}
-         {authState.user?.user?.role == "recruiter" && (
-        <Box
-          sx={{
-        
-
-            display: "flex",
-
-            alignItems: "center",
-            flexDirection: "column",
-            gap: 0.5,cursor:"pointer", scale: currentTab == "My_Jobs" ? 1.2: 1,transition:"0.3s"
-          }}
-          onClick={() => navigate("/Dashboard/My_Jobs")}
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 14 14"
-            id="Bag-Suitcase-4--Streamline-Flex"
-            height="28"
-            width="28"
-          >
-            <desc>
-              Bag Suitcase 4 Streamline Icon: https://streamlinehq.com
-            </desc>
-            <g id="bag-suitcase-4--product-business-briefcase">
-              <path
-                id="Intersect"
-                stroke={currentTab == "My_Jobs" ? "#b611b9": "#000000" }
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M7.00023 3.63989c-1.47511 0 -3.01706 0 -4.30967 0.23102 -0.61959 0.11073 -1.10769 0.58388 -1.24071 1.19907 -0.20962 0.96937 -0.20962 1.87358 -0.20962 3.24991 0 1.37634 0 2.28051 0.20962 3.24991 0.13302 0.6152 0.62112 1.0883 1.24071 1.1991 1.29261 0.231 2.83456 0.231 4.30967 0.231 1.47512 0 3.01707 0 4.30967 -0.231 0.6196 -0.1108 1.1077 -0.5839 1.2407 -1.1991 0.2096 -0.9694 0.2096 -1.87357 0.2096 -3.24991 0 -1.37633 0 -2.28054 -0.2096 -3.24991 -0.133 -0.61519 -0.6211 -1.08834 -1.2407 -1.19907 -1.2926 -0.23102 -2.83455 -0.23102 -4.30967 -0.23102Z"
-                stroke-width="0.6"
-              ></path>
-              <path
-                id="Vector 194"
-                stroke={currentTab == "My_Jobs" ? "#b611b9": "#000000" }
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M4.59961 3.64V3c0 -1.10457 0.89543 -2 2 -2h0.8c1.10457 0 2 0.89543 2 2v0.64"
-                stroke-width="0.6"
-              ></path>
-              <path
-                id="Vector 2184"
-                stroke={currentTab == "My_Jobs" ? "#b611b9": "#000000" }
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M1.24707 7 6.3703 8.71027c0.41105 0.13722 0.85555 0.13722 1.2666 0L12.7601 7"
-                stroke-width="0.6"
-              ></path>
-            </g>
-          </svg>
-
-          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem",color: currentTab == "My_Jobs" ? "#b611b9": "#000000" , }}>
-            My Jobs
-          </Typography>
-        </Box>)}
-
-        {/* My Jobs */}
-         {authState.user?.user?.role !== "recruiter" && (
-        <Box
-          sx={{
-        
-
-            
-            display: "flex",
-
-            alignItems: "center",
-            flexDirection: "column",
-            gap: 0.5,cursor:"pointer", scale: currentTab == "Saved" ? 1.2: 1,transition:"0.3s"
-          }}
-          onClick={() => navigate("/Dashboard/Saved")}
-        >
-          <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 10 10"
-                  id="Bookmark--Streamline-Micro"
-                  height="28"
-                  width="28"
-                >
-                  <desc>
-                    Bookmark Streamline Icon: https://streamlinehq.com
-                  </desc>
-                  <path
-                    fill={currentTab == "Saved" ? "#b611b9": "#000000" }
-                    d="M7.5 0h-5A1.5 1.5 0 0 0 1 1.5v8a0.5 0.5 0 0 0 0.791 0.407l3.064 -2.189a0.249 0.249 0 0 1 0.29 0l3.064 2.189A0.5 0.5 0 0 0 9 9.5v-8A1.5 1.5 0 0 0 7.5 0"
-                    stroke-width="1"
-                  ></path>
-                </svg>
-
-          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem",color: currentTab == "Saved" ? "#b611b9": "#000000" , }}>
-            Save Jobs
-          </Typography>
-        </Box>)}
-
-        {/* Apply */}
-        <Box
-          sx={{
-           
-            display: "flex",
-            alignItems: "center",
-            flexDirection: "column",
-            gap: 0.5,cursor:"pointer",scale: currentTab == "Applications" ? 1.2: 1,transition:"0.3s"
+            cursor: "pointer",
+            scale: currentTab == "Applications" ? 1.2 : 1,
+            transition: "0.3s",
           }}
           onClick={() => navigate("/Dashboard/Applications")}
         >
@@ -475,7 +484,7 @@ export default function MobileNavbar() {
             <path
               d="m6.814 7.952 -0.145 -1.424a1 1 0 0 1 0.893 -1.1l13.474 -1.375a1 1 0 0 1 1.1 0.894l0.849 8.3a1 1 0 0 1 -0.89 1.1L8.62 15.756a1 1 0 0 1 -1.1 -0.893l-0.339 -3.031"
               fill="none"
-              stroke={currentTab == "Applications" ? "#b611b9": "#000000" }
+              stroke={currentTab == "Applications" ? "#b611b9" : "#000000"}
               stroke-linecap="round"
               stroke-linejoin="round"
               stroke-width="1"
@@ -483,7 +492,7 @@ export default function MobileNavbar() {
             <path
               d="m14.255 10.761 5.848 -0.598"
               fill="none"
-              stroke={currentTab == "Applications" ? "#b611b9": "#000000" }
+              stroke={currentTab == "Applications" ? "#b611b9" : "#000000"}
               stroke-linecap="round"
               stroke-linejoin="round"
               stroke-width="1"
@@ -491,7 +500,7 @@ export default function MobileNavbar() {
             <path
               d="m17.403 7.389 2.041 -0.208"
               fill="none"
-              stroke={currentTab == "Applications" ? "#b611b9": "#000000" }
+              stroke={currentTab == "Applications" ? "#b611b9" : "#000000"}
               stroke-linecap="round"
               stroke-linejoin="round"
               stroke-width="1"
@@ -499,7 +508,7 @@ export default function MobileNavbar() {
             <path
               d="M1.013 10.517h1.714a3.861 3.861 0 0 1 1.645 -2.171 4.088 4.088 0 0 1 1.151 -0.394h4.215a1.477 1.477 0 0 1 1.477 1.477h0a1.476 1.476 0 0 1 -1.477 1.476H7.557l-0.031 0.117a3.159 3.159 0 0 1 -3.4 2.322h0"
               fill="none"
-              stroke={currentTab == "Applications" ? "#b611b9": "#000000" }
+              stroke={currentTab == "Applications" ? "#b611b9" : "#000000"}
               stroke-linecap="round"
               stroke-linejoin="round"
               stroke-width="1"
@@ -507,20 +516,24 @@ export default function MobileNavbar() {
             <path
               d="M1.086 18.267h2.206a3.85 3.85 0 0 0 3.158 1.685h7.317a2.831 2.831 0 0 0 1.863 -0.7h0a2.835 2.835 0 0 0 0.864 -1.358l0.2 -0.712"
               fill="none"
-              stroke={currentTab == "Applications" ? "#b611b9": "#000000" }
+              stroke={currentTab == "Applications" ? "#b611b9" : "#000000"}
               stroke-linecap="round"
               stroke-linejoin="round"
               stroke-width="1"
             ></path>
           </svg>
 
-          <Typography sx={{ fontFamily: "monospace", fontSize: "0.8rem",color: currentTab == "Applications" ? "#b611b9": "#000000" }}>
+          <Typography
+            sx={{
+              fontFamily: "monospace",
+              fontSize: "0.8rem",
+              color: currentTab == "Applications" ? "#b611b9" : "#000000",
+            }}
+          >
             Apply
           </Typography>
         </Box>
-
       </Box>
-
     </>
   );
 }
