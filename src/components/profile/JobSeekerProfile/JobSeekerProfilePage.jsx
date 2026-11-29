@@ -4,6 +4,7 @@ import JobSeekerProfileDesktop from "./Desktop/JobSeekerProfiledesktop";
 import JobSeekerProfileMobile from "./Mobile/JobSeekerProfileMobile";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import { getMeJS } from "../../../logic/api/profile/GetMe";
+import Navbar from "../../NavBar/Navbar";
 export default function MyProfileJS() {
 
   const { dispatch } = useProfile();
@@ -41,6 +42,7 @@ export default function MyProfileJS() {
 
   return (
     <>
+     <Navbar/>
      {isMobile &&  <JobSeekerProfileMobile/>}
          
          {!isMobile &&  <JobSeekerProfileDesktop/>}

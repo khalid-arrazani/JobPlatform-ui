@@ -41,8 +41,7 @@ export default function JobSeekerProfileMobile() {
           flexDirection: "column",
         }}
       >
-        {/* Header */}
-        <Navbar />
+       
 
         {/* Content */}
         <Box
