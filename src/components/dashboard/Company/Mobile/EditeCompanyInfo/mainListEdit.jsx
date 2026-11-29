@@ -1,7 +1,13 @@
 import { Box, Typography, Drawer, Avatar } from "@mui/material";
+import { DeleteIcon } from "lucide-react";
 
-export default function MainListEdit({ open, setOpen, section, setSection,setOpenEditModal }) {
-
+export default function MainListEdit({
+  open,
+  setOpen,
+  section,
+  setSection,
+  setOpenEditModal,
+}) {
   const onClose = () => {
     setOpen(false);
   };
@@ -12,7 +18,7 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
         onClose={onClose}
         open={open}
         sx={{
-          zIndex: 2000
+          zIndex: 2000,
         }}
         anchor="left"
       >
@@ -81,7 +87,10 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                 sx={{
                   height: "4rem",
                   width: "100%",
-                  bgcolor: section == "Company Information" ? "#e698fc67" : "#9f73ab00",
+                  bgcolor:
+                    section == "Company Information"
+                      ? "#e698fc67"
+                      : "#9f73ab00",
                   borderRadius: "10px",
                   display: "flex",
                   alignItems: "center",
@@ -121,13 +130,21 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <g id="Line Duotone/Users/User">
                       <path
                         id="Vector"
-                        stroke={section == "Company Information" ? "#3f0450f1" : "#0f0e0e"}
+                        stroke={
+                          section == "Company Information"
+                            ? "#3f0450f1"
+                            : "#0f0e0e"
+                        }
                         d="M12 10c2.2091 0 4 -1.79086 4 -4s-1.7909 -4 -4 -4C9.79086 2 8 3.79086 8 6s1.79086 4 4 4Z"
                         stroke-width="1.2 "
                       ></path>
                       <path
                         id="Vector_2"
-                        stroke={section == "Company Information" ? "#3f0450f1" : "#0f0e0e"}
+                        stroke={
+                          section == "Company Information"
+                            ? "#3f0450f1"
+                            : "#0f0e0e"
+                        }
                         d="M20 17.5c0 2.4853 0 4.5 -8 4.5s-8 -2.0147 -8 -4.5S7.58172 13 12 13c4.4183 0 8 2.0147 8 4.5Z"
                         stroke-width="1.2"
                       ></path>
@@ -138,7 +155,10 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                   sx={{
                     fontFamily: "monospace",
                     fontSize: "1.1rem",
-                    color: section == "Company Information" ? "#3f0450f1" : "#0f0e0e",
+                    color:
+                      section == "Company Information"
+                        ? "#3f0450f1"
+                        : "#0f0e0e",
                   }}
                 >
                   Company Information
@@ -150,7 +170,10 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                 sx={{
                   height: "4rem",
                   width: "100%",
-                  bgcolor: section == "Contact Information" ? "#e698fc67" : "#9f73ab00",
+                  bgcolor:
+                    section == "Contact Information"
+                      ? "#e698fc67"
+                      : "#9f73ab00",
                   borderRadius: "10px",
                   display: "flex",
                   alignItems: "center",
@@ -192,7 +215,11 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <path
                       d="M3 4.75h18s2 0 2 2v10.5s0 2 -2 2H3s-2 0 -2 -2V6.75s0 -2 2 -2"
                       fill="none"
-                      stroke={section == "Contact Information" ? "#3f0450f1" : "#0f0e0e"}
+                      stroke={
+                        section == "Contact Information"
+                          ? "#3f0450f1"
+                          : "#0f0e0e"
+                      }
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       stroke-width="1"
@@ -200,7 +227,11 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <path
                       d="M4.564 7.75h5v5h-5Z"
                       fill="none"
-                      stroke={section == "Contact Information" ? "#3f0450f1" : "#0f0e0e"}
+                      stroke={
+                        section == "Contact Information"
+                          ? "#3f0450f1"
+                          : "#0f0e0e"
+                      }
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       stroke-width="1"
@@ -208,7 +239,11 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <path
                       d="m4.564 15.75 4.436 0"
                       fill="none"
-                      stroke={section == "Contact Information" ? "#3f0450f1" : "#0f0e0e"}
+                      stroke={
+                        section == "Contact Information"
+                          ? "#3f0450f1"
+                          : "#0f0e0e"
+                      }
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       stroke-width="1"
@@ -216,7 +251,11 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <path
                       d="m15 8.25 4.238 0"
                       fill="none"
-                      stroke={section == "Contact Information" ? "#3f0450f1" : "#0f0e0e"}
+                      stroke={
+                        section == "Contact Information"
+                          ? "#3f0450f1"
+                          : "#0f0e0e"
+                      }
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       stroke-width="1"
@@ -224,7 +263,11 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <path
                       d="m15 15.75 4.238 0"
                       fill="none"
-                      stroke={section == "Contact Information" ? "#3f0450f1" : "#0f0e0e"}
+                      stroke={
+                        section == "Contact Information"
+                          ? "#3f0450f1"
+                          : "#0f0e0e"
+                      }
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       stroke-width="1"
@@ -232,7 +275,11 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <path
                       d="m13.291 12 5.947 0"
                       fill="none"
-                      stroke={section == "Contact Information" ? "#3f0450f1" : "#0f0e0e"}
+                      stroke={
+                        section == "Contact Information"
+                          ? "#3f0450f1"
+                          : "#0f0e0e"
+                      }
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       stroke-width="1"
@@ -243,7 +290,10 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                   sx={{
                     fontFamily: "monospace",
                     fontSize: "1.1rem",
-                    color: section == "Contact Information" ? "#3f0450f1" : "#0f0e0e",
+                    color:
+                      section == "Contact Information"
+                        ? "#3f0450f1"
+                        : "#0f0e0e",
                   }}
                 >
                   Contact information
@@ -255,7 +305,8 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                 sx={{
                   height: "4rem",
                   width: "100%",
-                  bgcolor: section == "Social Links" ? "#e698fc67" : "#9f73ab00",
+                  bgcolor:
+                    section == "Social Links" ? "#e698fc67" : "#9f73ab00",
                   borderRadius: "10px",
                   display: "flex",
                   alignItems: "center",
@@ -385,27 +436,21 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                     <g id="Line Duotone/School/Square Academic Cap">
                       <path
                         id="Vector"
-                        stroke={
-                          section == "Benefits" ? "#3f0450f1" : "#0f0e0e"
-                        }
+                        stroke={section == "Benefits" ? "#3f0450f1" : "#0f0e0e"}
                         stroke-linecap="round"
                         d="M2 8.5V14"
                         stroke-width="1.2"
                       ></path>
                       <path
                         id="Vector_2"
-                        stroke={
-                          section == "Benefits" ? "#3f0450f1" : "#0f0e0e"
-                        }
+                        stroke={section == "Benefits" ? "#3f0450f1" : "#0f0e0e"}
                         stroke-linecap="round"
                         d="M19 11.5v5.1254c0 1.008 -0.5035 1.9518 -1.3853 2.4402C16.1463 19.8787 13.796 21 12 21c-1.796 0 -4.1463 -1.1213 -5.61467 -1.9344C5.5035 18.5772 5 17.6334 5 16.6254V11.5"
                         stroke-width="1.2"
                       ></path>
                       <path
                         id="Vector_3"
-                        stroke={
-                          section == "Benefits" ? "#3f0450f1" : "#0f0e0e"
-                        }
+                        stroke={section == "Benefits" ? "#3f0450f1" : "#0f0e0e"}
                         d="M9.78272 3.49965c1.42098 -0.6662 3.01348 -0.6662 4.43448 0l6.6912 3.13699c1.4555 0.68235 1.4555 3.04441 0 3.72676l-6.6911 3.137c-1.421 0.6661 -3.0135 0.6661 -4.43449 0l-6.69121 -3.137c-1.45547 -0.68239 -1.45546 -3.04445 0 -3.72681l6.69112 -3.13694Z"
                         stroke-width="1.2"
                       ></path>
@@ -422,13 +467,8 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
                   Benefits
                 </Typography>
               </Box>
-
-          
             </Box>
           </Box>
-
-
-
 
           <Box
             sx={{
@@ -442,8 +482,10 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
             }}
           >
             <Box
-            onClick={()=>{setOpenEditModal(false);setSection("Profile")
-            }}
+              onClick={() => {
+                setOpenEditModal(false);
+                setSection("Profile");
+              }}
               sx={{
                 width: "100%",
                 height: "4.2rem",
@@ -495,7 +537,107 @@ export default function MainListEdit({ open, setOpen, section, setSection,setOpe
             </Box>
           </Box>
 
+          {/* Delete */}
 
+          <Box
+            sx={{
+              height: "7rem",
+              width: "100%",
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "center",
+              boxSizing: "border-box",
+              px: 2,
+            }}
+          >
+            <Box
+              onClick={() => {
+                setOpenEditModal(false);
+                setSection("Profile");
+              }}
+              sx={{
+                width: "100%",
+                height: "4.2rem",
+                bgcolor: "#ef474780",
+                borderRadius: "8px",
+                display: "flex",
+                p: 0.8,
+                alignItems: "center",
+                gap: 1,
+                cursor: "pointer",
+                transition: "0.1s",
+
+                ":active": { scale: "1.01", bgcolor: "#f83232c5" },
+                justifyContent:"center"
+              }}
+            >
+              
+              <Typography
+                sx={{
+                  fontFamily: "monospace",
+                  fontSize: "1.2rem",
+                  
+                  color: "#bd0000c2",fontWeight:500
+                }}
+              >
+                Delete Company
+              </Typography>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 48 48"
+                id="Trash-Outline--Streamline-Ionic-Outline"
+                height="28"
+                width="30"
+              >
+                <desc>
+                  Trash Outline Streamline Icon: https://streamlinehq.com
+                </desc>
+                <path
+                  stroke="#bd0000c2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m8.8808 8.8804 2.0999 33.5997c0.0997 1.9413 1.512 3.3599 3.36 3.3599h19.3197c1.8554 0 3.2414 -1.4185 3.36 -3.3599l2.1 -33.5997"
+                  stroke-width="3"
+                ></path>
+                <path
+                  stroke="#bd0000c2"
+                  stroke-linecap="round"
+                  stroke-miterlimit="10"
+                  d="M5.5202 8.8804h36.9596"
+                  stroke-width="3"
+                ></path>
+                <path
+                  stroke="#bd0000c2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17.2801 8.8798V4.68c-0.0009 -0.3312 0.0635 -0.6594 0.1898 -0.9655 0.1264 -0.3062 0.3118 -0.5844 0.5461 -0.8186 0.2342 -0.2342 0.5124 -0.4198 0.8186 -0.5461 0.3061 -0.1263 0.6343 -0.1908 0.9655 -0.1898H28.2c0.3311 -0.001 0.6593 0.0635 0.9654 0.1898 0.3062 0.1263 0.5845 0.3119 0.8186 0.5461 0.2343 0.2342 0.4198 0.5124 0.5461 0.8186 0.1263 0.3061 0.1908 0.6343 0.1898 0.9655v4.1998"
+                  stroke-width="3"
+                ></path>
+                <path
+                  stroke="#bd0000c2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M23.9997 15.5998v23.5198"
+                  stroke-width="3"
+                ></path>
+                <path
+                  stroke="#bd0000c2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m16.4403 15.5998 0.84 23.5198"
+                  stroke-width="3"
+                ></path>
+                <path
+                  stroke="#bd0000c2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m31.5596 15.5998 -0.84 23.5198"
+                  stroke-width="3"
+                ></path>
+              </svg>
+            </Box>
+          </Box>
         </Box>
       </Drawer>
     </>

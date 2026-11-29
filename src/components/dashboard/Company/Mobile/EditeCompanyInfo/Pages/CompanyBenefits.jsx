@@ -3,14 +3,11 @@ import {
   Box,
   Divider,
   TextField,
-
   Autocomplete,
   Button,
   Card,
   CircularProgress,
 } from "@mui/material";
-
-
 
 import {
   Laptop,
@@ -30,7 +27,6 @@ import {
 import { useEffect, useState } from "react";
 import { useAuth } from "../../../../../../logic/context/AuthContext";
 import { UpdateMyCompany } from "../../../../../../logic/api/company/Company";
- 
 
 const companyBenefits = [
   {
@@ -284,85 +280,196 @@ export default function CompanyBenefits({ CompanyInfo, fetchCompany }) {
   return (
     <>
       <Box
-      sx={{
-        display: "flex",
-        gap: 2,
-        px: 2,
-        pt: 2,
-        flexDirection: "column",
-        height: "100%",
-        boxSizing: "border-box",
-        overflowY: "auto",
-        overflowX: "hidden",
-      }}
-    >
-      <Typography
         sx={{
-          fontSize: "1.2rem",
-          fontWeight: 600,
-          color: "#050318d2",
-          fontFamily: "monospace",
-
-          boxSizing: "border-box",
-          borderBottom: "1px dashed #ddd",
-          width: "fit-content",
-          mb: 1,
-        }}
-      >
-        Edite Company Benefits
-      </Typography>
-
-       
- 
-
-      <Box
-        sx={{
-          height: "fit-content",
-          boxSizing: "border-box",
-          alignSelf: "end",
-          borderTop: " dashed 1px #d0d0d0",
           display: "flex",
-          alignItems: "center",
-          justifyContent: "end",
-          pb: 2,
-
-          pt:1,
-          width: "100%",
+          gap: 2,
+          px: 2,
+          pt: 2,
+          flexDirection: "column",
+          height: "100%",
+          boxSizing: "border-box",
+          overflowY: "auto",
+          overflowX: "hidden",
         }}
       >
-        <Button
-          onClick={UpdateMyCompanyBenefits}
-          variant="contained"
-          size="large"
-          fullWidth
+        <Typography
           sx={{
-            display: "flex",
-            gap: 2,
-            height: "2.5rem",
-            fontSize: "1.1rem",
-            bgcolor: !hasChanges ? "#969696" : null,
+            fontSize: "1.2rem",
+            fontWeight: 600,
+            color: "#050318d2",
             fontFamily: "monospace",
-            
-            textTransform: "none",
+
+            boxSizing: "border-box",
+            borderBottom: "1px dashed #ddd",
+            width: "fit-content",
+            mb: 1,
           }}
         >
-          Save Change{" "}
-          {reload ? (
-            <CircularProgress
-              sx={{
-                color: "#ffffff",
-                "& .MuiCircularProgress-track": {
-                  stroke: "#000000",
-                },
-              }}
-              enableTrackSlot
-              size="25px"
-              aria-label="Loading…"
-            />
-          ) : null}
-        </Button>
+          Edite Company Benefits
+        </Typography>
+
+        <Box
+          sx={{
+            width: "100%",
+            height: "fit-content",
+            boxSizing: "border-box",
+            flex:1
+          }}
+        >
+          <Box
+            sx={{
+              justifyContent: "space-between",
+              display: "flex",
+              flexWrap: "wrap",
+              gap: 1.5,
+              mb: 1.5,
+              width: "100%",
+              height: "fit-content",
+              border: "dashed 0.5px #c8c8c8",
+              p: 2,
+              px: 2,
+              boxSizing: "border-box",
+              overflow: "auto",
+              borderRadius: "25px",
+            }}
+          >
+            {selectedBenefitObjects?.map((benefit) => {
+              return (
+                <Card
+                  key={benefit.label}
+                  sx={{
+                    boxSizing: "border-box",
+                    width: "6rem",
+                    height: "fit-content",
+                    px: 1.8,
+                    py: 1.5,
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "center",
+                    borderRadius: "14px",
+                    border: "1px solid #b8b8b89b",
+                    cursor: "pointer",
+                    boxShadow: "0 8px 24px rgba(39, 38, 38, 0)",
+                    transition: "0.5s",
+                    "&:hover": {
+                      transform: "translateY(-4px)",
+                      boxShadow: "0 8px 10px rgba(15, 23, 42, 0.2)",
+                    },
+                  }}
+                >
+                  <Box
+                    sx={{
+                      width: "2rem",
+                      height: "2rem",
+                      p: "0.7rem",
+                      borderRadius: "12px",
+                      bgcolor: benefit.bg,
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      mb: 1,
+                    }}
+                  >
+                    {<benefit.icon size={"1.5rem"} color={benefit.color} />}
+                  </Box>
+
+                  <Typography
+                    sx={{
+                      textAlign: "center",
+                      fontSize: "0.8rem",
+                      fontWeight: 600,
+                      color: "#06051cd1",
+                      fontFamily: "monospace",
+                    }}
+                  >
+                    {benefit.label}
+                  </Typography>
+                </Card>
+              );
+            })}
+          </Box>
+
+          <Autocomplete
+            multiple
+            size="small"
+            disableCloseOnSelect
+            options={companyBenefit}
+            value={company_benefit}
+            onChange={(event, newValue) => {
+              if (newValue.length <= 6) {
+                setCompany_benefit(newValue);
+              }
+            }}
+            getOptionDisabled={(option) =>
+              company_benefit.length >= 6 && !company_benefit.includes(option)
+            }
+            renderTags={() => null}
+            sx={{
+              "& .MuiAutocomplete-tag": {
+                display: "none",
+              },
+            }}
+            slotProps={{
+              popper: { sx: { transition: "none", animation: "none", m: 5 } },
+            }}
+            renderInput={(params) => (
+              <TextField
+                {...params}
+                placeholder={`${company_benefit.length}/6 benefits selected`}
+              />
+            )}
+          />
+        </Box>
+
+        <Box
+          sx={{
+            height: "fit-content",
+            boxSizing: "border-box",
+            alignSelf: "end",
+            borderTop: " dashed 1px #d0d0d0",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "end",
+            pb: 2,
+
+            pt: 1,
+            width: "100%",
+          }}
+        >
+          <Button
+            onClick={UpdateMyCompanyBenefits}
+            variant="contained"
+            size="large"
+            fullWidth
+            sx={{
+              display: "flex",
+              gap: 2,
+              height: "2.5rem",
+              fontSize: "1.1rem",
+              bgcolor: !hasChanges ? "#969696" : null,
+              fontFamily: "monospace",
+
+              textTransform: "none",
+            }}
+          >
+            Save Change{" "}
+            {reload ? (
+              <CircularProgress
+                sx={{
+                  color: "#ffffff",
+                  "& .MuiCircularProgress-track": {
+                    stroke: "#000000",
+                  },
+                }}
+                enableTrackSlot
+                size="25px"
+                aria-label="Loading…"
+              />
+            ) : null}
+          </Button>
+        </Box>
+
       </Box>
-    </Box>
     </>
   );
 }
