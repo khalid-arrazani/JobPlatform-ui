@@ -1,5 +1,5 @@
-import { Box, Typography, Drawer, Avatar } from "@mui/material";
-import { DeleteIcon } from "lucide-react";
+import { Box, Typography, Drawer} from "@mui/material";
+
 
 export default function MainListEdit({
   open,
@@ -472,24 +472,25 @@ export default function MainListEdit({
 
           <Box
             sx={{
-              height: "7rem",
+              height: "fit-content",
               width: "100%",
               display: "flex",
               justifyContent: "center",
               alignItems: "center",
               boxSizing: "border-box",
               px: 2,
+              mb:2
             }}
           >
             <Box
               onClick={() => {
                 setOpenEditModal(false);
-                setSection("Profile");
+                setSection("Company Information");
               }}
               sx={{
                 width: "100%",
-                height: "4.2rem",
-                bgcolor: "#edededfd",
+                height: "3rem",
+                bgcolor: "#e2d6e9fd",
                 borderRadius: "8px",
                 display: "flex",
                 p: 0.8,
@@ -499,12 +500,10 @@ export default function MainListEdit({
                 transition: "0.1s",
 
                 ":active": { scale: "1.01", bgcolor: "#be9ec6c5" },
+                justifyContent:"center"
               }}
             >
-              <Avatar
-                src="https://imgs.search.brave.com/sgSqeqpujrTJDQYBggmQDyLTjvjcKb7a4MsC7A2-fuU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vdXNlci1wcm9m/aWxlLXBuZy1wcm9m/ZXNzaW9uYWwtYnVz/aW5lc3NtYW4tc3Rp/Y2tlci10cmFuc3Bh/cmVudC1iYWNrZ3Jv/dW5kXzUzODc2LTEw/NDg5MjkuanBnP3Nl/bXQ9YWlzX2h5YnJp/ZCZ3PTc0MCZxPTgw"
-                sx={{ height: "3.5rem", width: "3.5rem" }}
-              />
+              
               <Typography
                 sx={{
                   fontFamily: "monospace",
@@ -513,7 +512,7 @@ export default function MainListEdit({
                   color: "#050215f1",
                 }}
               >
-                Back to Profile
+                Back to Company Page
               </Typography>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -534,6 +533,7 @@ export default function MainListEdit({
                   ></path>
                 </g>
               </svg>
+
             </Box>
           </Box>
 
@@ -541,13 +541,14 @@ export default function MainListEdit({
 
           <Box
             sx={{
-              height: "7rem",
+              height: "fil-content",
               width: "100%",
               display: "flex",
               justifyContent: "center",
               alignItems: "center",
               boxSizing: "border-box",
               px: 2,
+              mb:2
             }}
           >
             <Box
@@ -558,7 +559,7 @@ export default function MainListEdit({
               sx={{
                 width: "100%",
                 height: "3rem",
-                bgcolor: "#ef474780",
+                bgcolor: "#f5575780",
                 borderRadius: "8px",
                 display: "flex",
                 p: 0.8,
@@ -566,8 +567,7 @@ export default function MainListEdit({
                 gap: 1,
                 cursor: "pointer",
                 transition: "0.1s",
-
-                ":active": { scale: "1.01", bgcolor: "#f83232c5" },
+                ":active": { scale: "1.005", bgcolor: "#f83232c5" },
                 justifyContent:"center"
               }}
             >

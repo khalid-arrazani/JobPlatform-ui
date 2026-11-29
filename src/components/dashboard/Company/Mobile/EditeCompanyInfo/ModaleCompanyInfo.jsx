@@ -203,6 +203,8 @@ export default function ModalInfo({
             setSection={setPart}
             open={openList}
             setOpen={setOpenList}
+
+            setOpenEditModal={setOpen}
           />
 
           {/* content */}
