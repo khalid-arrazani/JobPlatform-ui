@@ -201,7 +201,8 @@ export default function ListApply() {
                 </Box>
               </Box>
 
-              <Box sx={{ width: "100%", height: "3rem", display: "flex",boxSizing:"border-box",py:1 }}>
+              <Box sx={{ width: "100%", height: "3.5rem", display: "flex",boxSizing:"border-box"}}>
+
                 <Box
                   sx={{
                     width: "50%",
@@ -282,6 +283,7 @@ export default function ListApply() {
                     }}
                   />
                 </Box>
+
               </Box>
             </Card>
           ))
