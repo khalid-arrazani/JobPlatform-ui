@@ -1,10 +1,11 @@
 import { Card, Typography, Box, Avatar, Chip } from "@mui/material";
 
-import { useApply } from "../../../../../logic/context/ApplyContext";
+
 
 import { formatDistanceToNow, format } from "date-fns";
 import MenuApply from "./Menu";
 import NoApplyFound from "./EmptyList/NoApplyFound";
+import { useApply } from "../../../../../logic/context/ApplyContext";
  
 
 export default function ListApply() {

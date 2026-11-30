@@ -21,6 +21,7 @@ import PsychologyIcon from "@mui/icons-material/Psychology";
 import { useProfile } from "../../../../../logic/context/profileContext";
 
 
+
 export default function ProfileCard() {
   const { ...state } = useProfile();
 

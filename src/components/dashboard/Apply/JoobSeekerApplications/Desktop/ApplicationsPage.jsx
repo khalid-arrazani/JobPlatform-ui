@@ -7,10 +7,9 @@ import { useEffect,  } from "react";
 
 import ListApply from "./ListApply";
 
-
-import { useApply } from "../../../../../logic/context/ApplyContext";
 import LoadingList from "./LoadingList";
 import ProfileCard from "./ProfileCard";
+import { useApply } from "../../../../../logic/context/ApplyContext";
 
 export default function ApplicationsJs() {
  
