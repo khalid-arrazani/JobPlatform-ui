@@ -11,7 +11,7 @@ import LoadingList from "./LoadingList";
 import ProfileCard from "./ProfileCard";
 import { useApply } from "../../../../../logic/context/ApplyContext";
 
-export default function ApplicationsJs() {
+export default function ApplicationsJsDesktop() {
  
  
 
