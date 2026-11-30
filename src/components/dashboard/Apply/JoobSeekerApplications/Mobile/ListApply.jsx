@@ -211,8 +211,8 @@ export default function ListApply() {
               >
                 <Box sx={{ width: "50%",  height: "100%" ,textAlign:"center",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center"}}>
 
-                  <Typography sx={{fontFamily:"monospace",fontSize:"0.8rem",color:"#858383",fontWeight:600}}>Applied on</Typography>
-                  <Typography sx={{fontFamily:"monospace",fontSize:"0.8rem"}}> 4 months ago</Typography>
+                  <Typography sx={{fontFamily:"monospace",fontSize:"0.8rem",color:"#6c6c6c",fontWeight:600}}>Applied on</Typography>
+                  <Typography sx={{fontFamily:"monospace",fontSize:"1rem",fontWeight:600,color:"#02031fb6"}}> 4 months ago</Typography>
                 </Box>
 
 
