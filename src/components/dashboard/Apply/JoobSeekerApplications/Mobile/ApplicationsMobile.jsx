@@ -49,17 +49,22 @@ export default function ApplicationsJsMobile() {
           <Header  />
 
           <Box
-            sx={{
+             sx={{
               width: "100%",
-              height: "100%",
+              flex: 1,
               boxSizing: "border-box",
               placeItems: "center",
-              overflow:"hidden"
+              overflow: "auto",
+              borderTop: "solid 0.1px #8d8d8d3a",
+            
+              display: "flex",
+              flexDirection: "column",
+              pb:1,gap:2
             }}
           >
             {isLoading ? <LoadingList/>:<ListApply/>}
            
-          </Box>
+         
 
           <Pagination
             onChange={handleChange}
@@ -71,7 +76,7 @@ export default function ApplicationsJsMobile() {
               mb: 2,
             }}
           />
-       
+        </Box>
 
         
       </Box>
