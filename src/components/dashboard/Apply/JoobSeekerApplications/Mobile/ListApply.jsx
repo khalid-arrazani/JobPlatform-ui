@@ -53,19 +53,20 @@ export default function ListApply() {
             <Box
               sx={{
                 height: "100%",
-                minWidth: "6.5rem",
+                minWidth: "5rem",
                 boxSizing: "border-box",
                 p: 1,
-                borderRight: "solid 1px #ddd",
+                borderRight: "solid 1px #dddddd75",
+                display:"flex",justifyContent:"center"
               }}
             >
               <Avatar
                 src={app?.company?.companyLogo?.url}
-                sx={{ width: "5rem", height: "5rem", borderRadius: "10px",bgcolor:"#ddd",p:1,boxSizing:"border-box" }}
+                sx={{ width: "4.5rem", height: "4.5rem", borderRadius: "10px",bgcolor:"#ddddddc1",p:1,boxSizing:"border-box" }}
               />
             </Box>
 
-            <Box sx={{ height: "100%", flex: 1, display: "flex", pr: 1 }}>
+            <Box sx={{ height: "100%", flex: 1, display: "flex"   }}>
 
 
               {/* <Box
