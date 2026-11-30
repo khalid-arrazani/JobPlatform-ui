@@ -45,7 +45,12 @@ export default function ListApply() {
             >
               {/* top content */}
               <Box
-                sx={{ width: "100%", display: "flex", height: "fit-content" ,borderBottom:"1px dashed #ddd"}}
+                sx={{
+                  width: "100%",
+                  display: "flex",
+                  height: "fit-content",
+                  borderBottom: "1px dashed #ddd",
+                }}
               >
                 {/* company avatar */}
                 <Box
@@ -54,7 +59,7 @@ export default function ListApply() {
                     minWidth: "5rem",
                     boxSizing: "border-box",
                     p: 1,
-                   
+
                     display: "flex",
                     justifyContent: "center",
                   }}
@@ -73,7 +78,6 @@ export default function ListApply() {
                 </Box>
 
                 <Box sx={{ height: "auto", flex: 1, display: "flex" }}>
-
                   <Box
                     sx={{
                       height: "100%",
@@ -81,8 +85,6 @@ export default function ListApply() {
                       display: "flex",
                       flexDirection: "column",
                       justifyContent: "center",
-                      
-                      
                     }}
                   >
                     {/* titel */}
@@ -98,10 +100,7 @@ export default function ListApply() {
                       {app?.job?.title.length > 28 ? "..." : null}
                     </Typography>
 
-
-
-
-                     {/* location */}
+                    {/* location */}
                     <Typography
                       sx={{
                         fontSize: "0.8rem",
@@ -113,24 +112,16 @@ export default function ListApply() {
                       {app?.job?.location}
                     </Typography>
 
-
-
-
-
-                    {/* applied on  */}
+                    {/* location */}
                     <Typography
                       sx={{
                         fontSize: "0.8rem",
                         fontWeight: 600,
                         fontFamily: "monospace",
                         color: "#02020db4",
-                        mb: 0.5,
                       }}
                     >
-                      Applied on {""}
-                      {formatDistanceToNow(new Date(app?.createdAt), {
-                        addSuffix: true,
-                      })}
+                      {app?.job?.location}
                     </Typography>
                   </Box>
 
@@ -203,33 +194,90 @@ export default function ListApply() {
                 </Box>
               </Box> */}
                 </Box>
-                
               </Box>
 
-              <Box
-                sx={{ width: "100%" , height: "3rem",display:"flex" }}
-              >
-                <Box sx={{ width: "50%",  height: "100%" ,textAlign:"center",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center"}}>
-                  <Typography sx={{fontFamily:"monospace",fontSize:"0.8rem",color:"#6c6c6c",fontWeight:600}}>Applied on</Typography>
-                  <Typography sx={{fontFamily:"monospace",fontSize:"0.88rem",fontWeight:600,color:"#02031fb6"}}> about 23 hours ago</Typography>
+              <Box sx={{ width: "100%", height: "3rem", display: "flex" }}>
+                <Box
+                  sx={{
+                    width: "50%",
+                    height: "100%",
+                    textAlign: "center",
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "center",
+                    justifyContent: "center",
+                  }}
+                >
+                  <Typography
+                    sx={{
+                      fontFamily: "monospace",
+                      fontSize: "0.8rem",
+                      color: "#6c6c6c",
+                      fontWeight: 600,
+                    }}
+                  >
+                    Applied on
+                  </Typography>
+                  <Typography
+                    sx={{
+                      fontFamily: "monospace",
+                      fontSize: "0.88rem",
+                      fontWeight: 600,
+                      color: "#02031fb6",
+                    }}
+                  >
+                    {" "}
+                    about 23 hours ago
+                  </Typography>
                 </Box>
 
+                <Box
+                  sx={{
+                    width: "50%",
+                    height: "100%",
+                    textAlign: "center",
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "center",
+                    justifyContent: "center",
+                  }}
+                >
+                  <Chip
+                    label={`• ${app?.status}`}
+                    sx={{
+                      fontSize: "1rem",
+                      borderRadius: "5px",
+                      fontFamily: "monospace",
+                      color:
+                        app?.status == "Pending"
+                          ? "#F59E0B"
+                          : app?.status == "Accepted"
+                            ? "#10B981"
+                            : app?.status == "Interview"
+                              ? "#8B5CF6"
+                              : app?.status == "Rejected"
+                                ? "#EF4444"
+                                : app?.status == "Under review"
+                                  ? "#3B82F6"
+                                  : null,
 
-
-
-                <Box sx={{ width: "50%",  height: "100%" ,textAlign:"center",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center"}}>
-
-                  <Box> • Accepted </Box>
-
-
+                      bgcolor:
+                        app?.status == "Pending"
+                          ? "#FEF3C7"
+                          : app?.status == "Accepted"
+                            ? "#D1FAE5"
+                            : app?.status == "Interview"
+                              ? "#EDE9FE"
+                              : app?.status == "Rejected"
+                                ? "#FEE2E2"
+                                : app?.status == "Under review"
+                                  ? "#DBEAFE"
+                                  : null,
+                      fontWeight: 600,
+                    }}
+                  />
                 </Box>
-
-
               </Box>
-
-
-
-
             </Card>
           ))
         ) : (
