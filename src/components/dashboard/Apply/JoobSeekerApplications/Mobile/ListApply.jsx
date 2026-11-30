@@ -50,6 +50,8 @@ export default function ListApply() {
             }}
             key={app._id}
           >
+
+            {/* company avatar */}
             <Box
               sx={{
                 height: "100%",
