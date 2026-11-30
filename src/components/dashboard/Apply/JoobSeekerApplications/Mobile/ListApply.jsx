@@ -1,16 +1,12 @@
 import { Card, Typography, Box, Avatar, Chip } from "@mui/material";
 
-
-
 import { formatDistanceToNow, format } from "date-fns";
 import MenuApply from "./Menu";
 import NoApplyFound from "./EmptyList/NoApplyFound";
 import { useApply } from "../../../../../logic/context/ApplyContext";
- 
 
 export default function ListApply() {
-  const {...state } = useApply();
-
+  const { ...state } = useApply();
 
   return (
     <>
@@ -23,104 +19,113 @@ export default function ListApply() {
           overflow: "auto",
         }}
       >
-        {state?.ListApply?.hasApply ? 
-        
-        state?.ListApply?.applications?.map((app) => (
-
-
-
-          <Card
-            sx={{
-              height: "8rem",
-              width: "95%",
-              my: 1,
-              border: "1px solid #cfcececa",
-              boxSizing: "border-box",
-              display: "flex",
-              boxShadow: "0 2px 8px rgba(15, 23, 42, 0.06)",
-              transition: "all 0.25s ease",
-
-              "&:hover": {
-                transform: "translateY(-3px)",
-                boxShadow: "0 10px 25px rgba(15, 23, 42, 0.12)",
-                borderColor: "#b8b8b8",
-                cursor: "pointer",
-              },
-              borderRadius:"10px"
-            }}
-            key={app._id}
-          >
-
-            {/* company avatar */}
-            <Box
+        {state?.ListApply?.hasApply ? (
+          state?.ListApply?.applications?.map((app) => (
+            <Card
               sx={{
-                height: "100%",
-                minWidth: "5rem",
+                height: "auto",
+                width: "95%",
+                my: 1,
+                border: "1px solid #cfcececa",
                 boxSizing: "border-box",
-                p: 1,
-                borderRight: "solid 1px #dddddd75",
-                display:"flex",justifyContent:"center"
+                display: "flex",
+                flexDirection: "column",
+                boxShadow: "0 2px 8px rgba(15, 23, 42, 0.06)",
+                transition: "all 0.25s ease",
+
+                "&:hover": {
+                  transform: "translateY(-3px)",
+                  boxShadow: "0 10px 25px rgba(15, 23, 42, 0.12)",
+                  borderColor: "#b8b8b8",
+                  cursor: "pointer",
+                },
+                borderRadius: "10px",
               }}
+              key={app._id}
             >
-              <Avatar
-                src={app?.company?.companyLogo?.url}
-                sx={{ width: "4.5rem", height: "4.5rem", borderRadius: "10px",bgcolor:"#ddddddc1",p:1,boxSizing:"border-box" }}
-              />
-            </Box>
-
-            <Box sx={{ height: "100%", flex: 1, display: "flex"   }}>
-
-
-              {/* <Box
-                sx={{
-                  height: "100%",
-                  width: "50%",
-                  display: "flex",
-                  flexDirection: "column",
-                  justifyContent: "center",
-                  gap: 0.5,
-                  pl: 1,
-                }}
+              {/* top content */}
+              <Box
+                sx={{ width: "100%", display: "flex", height: "fit-content" }}
               >
-                <Typography
+                {/* company avatar */}
+                <Box
                   sx={{
-                    fontSize: "1.5rem",
-                    fontWeight: 600,
-                    fontFamily: "ui-monospace",
+                    height: "100%",
+                    minWidth: "5rem",
+                    boxSizing: "border-box",
+                    p: 1,
+                    borderRight: "solid 1px #dddddd75",
+                    display: "flex",
+                    justifyContent: "center",
                   }}
                 >
-                  {app?.job?.title.slice(0,28)}
+                  <Avatar
+                    src={app?.company?.companyLogo?.url}
+                    sx={{
+                      width: "4.5rem",
+                      height: "4.5rem",
+                      borderRadius: "10px",
+                      bgcolor: "#ddddddc1",
+                      p: 1,
+                      boxSizing: "border-box",
+                    }}
+                  />
+                </Box>
 
-                  {app?.job?.title.length > 28 ? "...":null}
-                </Typography>
-                <Typography
-                  sx={{
-                    fontSize: "0.8rem",
-                    fontWeight: 600,
-                    fontFamily: "monospace",
-                    color: "#02020db4",
-                  }}
-                >
-                  {app?.job?.location}
-                </Typography>
-                <Typography
-                  sx={{
-                    fontSize: "0.8rem",
-                    fontWeight: 600,
-                    fontFamily: "monospace",
-                    color: "#02020db4",
-                    mb: 0.5,
-                  }}
-                >
-                  Applied on {""}
+                <Box sx={{ height: "auto", flex: 1, display: "flex" }}>
 
-                  {formatDistanceToNow(new Date(app?.createdAt), {
-                    addSuffix: true,
-                  })}
-                </Typography>
-              </Box> */}
+                  <Box
+                    sx={{
+                      height: "100%",
+                      width: "90%",
+                      display: "flex",
+                      flexDirection: "column",
+                      justifyContent: "center",
+                      gap: 0.5,
+                      pl: 1,
+                    }}
+                  >
+                    <Typography
+                      sx={{
+                        fontSize: "1rem",
+                        fontWeight: 600,
+                        fontFamily: "monospace",
+                      }}
+                    >
+                      {app?.job?.title.slice(0, 28)}
 
-              {/* <Box
+                      {app?.job?.title.length > 28 ? "..." : null}
+                    </Typography>
+
+
+
+                    <Typography
+                      sx={{
+                        fontSize: "0.8rem",
+                        fontWeight: 600,
+                        fontFamily: "monospace",
+                        color: "#02020db4",
+                      }}
+                    >
+                      {app?.job?.location}
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontSize: "0.8rem",
+                        fontWeight: 600,
+                        fontFamily: "monospace",
+                        color: "#02020db4",
+                        mb: 0.5,
+                      }}
+                    >
+                      Applied on {""}
+                      {formatDistanceToNow(new Date(app?.createdAt), {
+                        addSuffix: true,
+                      })}
+                    </Typography>
+                  </Box>
+
+                  {/* <Box
                 sx={{
                   height: "100%",
                   width: "50%",
@@ -188,15 +193,17 @@ export default function ListApply() {
                   <MenuApply JobId={app?.job?._id} />
                 </Box>
               </Box> */}
+                </Box>
+              </Box>
 
-
-
-            </Box>
-          </Card>
-        )):
-        <NoApplyFound/> }
-       
-       
+              <Box
+                sx={{ width: "100%", bgcolor: "#ddd", height: "3rem" }}
+              ></Box>
+            </Card>
+          ))
+        ) : (
+          <NoApplyFound />
+        )}
       </Box>
     </>
   );
