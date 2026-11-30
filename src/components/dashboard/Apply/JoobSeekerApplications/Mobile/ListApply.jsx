@@ -201,7 +201,7 @@ export default function ListApply() {
                 </Box>
               </Box>
 
-              <Box sx={{ width: "100%", height: "3rem", display: "flex" }}>
+              <Box sx={{ width: "100%", height: "3rem", display: "flex",boxSizing:"border-box",py:1 }}>
                 <Box
                   sx={{
                     width: "50%",
