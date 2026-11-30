@@ -54,7 +54,7 @@ export default function ListApply() {
                     minWidth: "5rem",
                     boxSizing: "border-box",
                     p: 1,
-                    borderRight: "solid 1px #dddddd75",
+                   
                     display: "flex",
                     justifyContent: "center",
                   }}
@@ -82,7 +82,7 @@ export default function ListApply() {
                       flexDirection: "column",
                       justifyContent: "center",
                       
-                      pl: 1,
+                      
                     }}
                   >
                     {/* titel */}
@@ -203,6 +203,7 @@ export default function ListApply() {
                 </Box>
               </Box> */}
                 </Box>
+                
               </Box>
 
               <Box
