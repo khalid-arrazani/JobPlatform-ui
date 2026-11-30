@@ -26,9 +26,12 @@ export default function ListApply() {
         {state?.ListApply?.hasApply ? 
         
         state?.ListApply?.applications?.map((app) => (
+
+
+
           <Card
             sx={{
-              height: "6.5rem",
+              height: "8rem",
               width: "95%",
               my: 1,
               border: "1px solid #cfcececa",
@@ -43,13 +46,14 @@ export default function ListApply() {
                 borderColor: "#b8b8b8",
                 cursor: "pointer",
               },
+              borderRadius:"10px"
             }}
             key={app._id}
           >
             <Box
               sx={{
                 height: "100%",
-                width: "6.5rem",
+                minWidth: "6.5rem",
                 boxSizing: "border-box",
                 p: 1,
                 borderRight: "solid 1px #ddd",
@@ -57,12 +61,14 @@ export default function ListApply() {
             >
               <Avatar
                 src={app?.company?.companyLogo?.url}
-                sx={{ width: "100%", height: "100%", borderRadius: "10px" }}
+                sx={{ width: "5rem", height: "5rem", borderRadius: "10px",bgcolor:"#ddd",p:1,boxSizing:"border-box" }}
               />
             </Box>
 
             <Box sx={{ height: "100%", flex: 1, display: "flex", pr: 1 }}>
-              <Box
+
+
+              {/* <Box
                 sx={{
                   height: "100%",
                   width: "50%",
@@ -109,9 +115,9 @@ export default function ListApply() {
                     addSuffix: true,
                   })}
                 </Typography>
-              </Box>
+              </Box> */}
 
-              <Box
+              {/* <Box
                 sx={{
                   height: "100%",
                   width: "50%",
@@ -178,7 +184,10 @@ export default function ListApply() {
 
                   <MenuApply JobId={app?.job?._id} />
                 </Box>
-              </Box>
+              </Box> */}
+
+
+
             </Box>
           </Card>
         )):
