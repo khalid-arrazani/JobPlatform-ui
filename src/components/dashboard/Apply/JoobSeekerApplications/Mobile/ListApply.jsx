@@ -109,7 +109,7 @@ export default function ListApply() {
                         color: "#02020db4",
                       }}
                     >
-                      {app?.job?.location}
+                      {app?.company?.name}
                     </Typography>
 
                     {/* location */}
