@@ -45,7 +45,7 @@ export default function ListApply() {
             >
               {/* top content */}
               <Box
-                sx={{ width: "100%", display: "flex", height: "fit-content" }}
+                sx={{ width: "100%", display: "flex", height: "fit-content" ,borderBottom:"1px dashed #ddd"}}
               >
                 {/* company avatar */}
                 <Box
@@ -207,7 +207,7 @@ export default function ListApply() {
               </Box>
 
               <Box
-                sx={{ width: "100%" , height: "3rem" }}
+                sx={{ width: "100%" , height: "3rem",display:"flex" }}
               >
                 <Box sx={{ width: "50%",  height: "100%" ,textAlign:"center",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center"}}>
                   <Typography sx={{fontFamily:"monospace",fontSize:"0.8rem",color:"#6c6c6c",fontWeight:600}}>Applied on</Typography>
@@ -217,7 +217,12 @@ export default function ListApply() {
 
 
 
-                <Box></Box>
+                <Box sx={{ width: "50%",  height: "100%" ,textAlign:"center",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center"}}>
+
+                  <Box> • Accepted </Box>
+
+
+                </Box>
 
 
               </Box>
