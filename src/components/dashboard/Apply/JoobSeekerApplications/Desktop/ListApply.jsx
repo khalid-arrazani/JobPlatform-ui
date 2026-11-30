@@ -1,6 +1,6 @@
 import { Card, Typography, Box, Avatar, Chip } from "@mui/material";
 
-import { useApply } from "../../../../logic/context/ApplyContext";
+import { useApply } from "../../../../../logic/context/ApplyContext";
 
 import { formatDistanceToNow, format } from "date-fns";
 import MenuApply from "./Menu";

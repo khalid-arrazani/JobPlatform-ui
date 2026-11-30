@@ -16,9 +16,9 @@ import { Badge } from "@mui/material";
 
 import { RiDeleteBinLine } from "react-icons/ri";
 
-import { useAuth } from "../../../../logic/context/AuthContext";
-import { CancelApplyForAJob } from "../../../../logic/api/apply/Apply";
-import { useApply } from "../../../../logic/context/ApplyContext";
+import { useAuth } from "../../../../../logic/context/AuthContext";
+import { CancelApplyForAJob } from "../../../../../logic/api/apply/Apply";
+import { useApply } from "../../../../../logic/context/ApplyContext";
 
 export default function ModalWarning ({JobId,open, setOpen}){
  const { setSnackBar } = useAuth();
