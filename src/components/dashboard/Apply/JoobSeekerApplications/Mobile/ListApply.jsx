@@ -81,13 +81,14 @@ export default function ListApply() {
                       display: "flex",
                       flexDirection: "column",
                       justifyContent: "center",
-                      gap: 0.5,
+                      
                       pl: 1,
                     }}
                   >
+                    {/* titel */}
                     <Typography
                       sx={{
-                        fontSize: "1rem",
+                        fontSize: "0.8rem",
                         fontWeight: 600,
                         fontFamily: "monospace",
                       }}
@@ -99,6 +100,8 @@ export default function ListApply() {
 
 
 
+
+                     {/* location */}
                     <Typography
                       sx={{
                         fontSize: "0.8rem",
@@ -109,6 +112,12 @@ export default function ListApply() {
                     >
                       {app?.job?.location}
                     </Typography>
+
+
+
+
+
+                    {/* applied on  */}
                     <Typography
                       sx={{
                         fontSize: "0.8rem",
