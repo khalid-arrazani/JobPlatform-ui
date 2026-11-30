@@ -50,6 +50,7 @@ export default function ListApply() {
                   display: "flex",
                   height: "fit-content",
                   borderBottom: "1px dashed #ddd",
+                  boxSizing:"border-box",py:1
                 }}
               >
                 {/* company avatar */}
@@ -87,10 +88,13 @@ export default function ListApply() {
                       justifyContent: "center",
                     }}
                   >
+
+
+
                     {/* titel */}
                     <Typography
                       sx={{
-                        fontSize: "0.8rem",
+                        fontSize: "0.98rem",
                         fontWeight: 600,
                         fontFamily: "monospace",
                       }}
@@ -100,10 +104,11 @@ export default function ListApply() {
                       {app?.job?.title.length > 28 ? "..." : null}
                     </Typography>
 
+
                     {/* location */}
                     <Typography
                       sx={{
-                        fontSize: "0.8rem",
+                        fontSize: "0.88rem",
                         fontWeight: 600,
                         fontFamily: "monospace",
                         color: "#02020db4",
@@ -115,7 +120,7 @@ export default function ListApply() {
                     {/* location */}
                     <Typography
                       sx={{
-                        fontSize: "0.8rem",
+                        fontSize: "0.88rem",
                         fontWeight: 600,
                         fontFamily: "monospace",
                         color: "#02020db4",
