@@ -76,6 +76,13 @@ export default function ApplicationsMobileRc() {
               }}
             />
           </Box>
+
+
+
+
+
+
+          
         </Box>
       </Box>
     </>

@@ -36,13 +36,14 @@ export default function ApplicationsJsMobile() {
         <Box
           sx={{
             width: "100%",
-            height: "100%",
+            height: "92.4vh",
             bgcolor: "#ffffff",
             display: "flex",
             flexDirection: "column",
             borderRight: "solid 0.5px #6160601c",
             boxSizing: "border-box",
-            px: 2,
+            px: 1,
+            pb: "5rem",
           }}
         >
           <Header  />
