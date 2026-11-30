@@ -3,13 +3,14 @@ import { Box } from "@mui/material";
 import { Pagination } from "@mui/material";
 
 import Header from "./header";
-import { useEffect,  } from "react";
+import { useEffect  } from "react";
 
 import ListApply from "./ListApply";
 
 import LoadingList from "./LoadingList";
 import ProfileCard from "./ProfileCard";
 import { useApply } from "../../../../../logic/context/ApplyContext";
+
 
 export default function ApplicationsJsDesktop() {
  

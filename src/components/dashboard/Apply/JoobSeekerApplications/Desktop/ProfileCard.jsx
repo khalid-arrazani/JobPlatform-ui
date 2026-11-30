@@ -22,6 +22,7 @@ import { useProfile } from "../../../../../logic/context/profileContext";
 
 
 
+
 export default function ProfileCard() {
   const { ...state } = useProfile();
 
