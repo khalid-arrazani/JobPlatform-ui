@@ -11,7 +11,7 @@ import { useEffect, useState } from "react";
 import { Box } from "@mui/material";
 import LoadingList from "./LoadingList";
 
-export default function CompaniesPage() {
+export default function CompaniesDesktopPage() {
   const [companies, setCompanies] = useState(null);
   const [loading, setLoading] = useState(false);
 
