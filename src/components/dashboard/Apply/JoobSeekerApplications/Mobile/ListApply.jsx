@@ -90,6 +90,7 @@ export default function ListApply() {
                       display: "flex",
                       flexDirection: "column",
                       justifyContent: "center",
+                      gap:0.2
                     }}
                   >
                     {/* titel */}
@@ -175,6 +176,7 @@ export default function ListApply() {
                     fontWeight: 600,
                     fontFamily: "monospace",
                     mt: 0.8,
+                    width:"fit-content"
                   }}
                 />
                   </Box>
