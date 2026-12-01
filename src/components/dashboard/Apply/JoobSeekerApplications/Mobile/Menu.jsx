@@ -58,10 +58,12 @@ export default function MenuApply({ JobId }) {
           ":hover": { bgcolor: "#dddddd00"
            }
            ,bgcolor:"#f5f5f5",borderRadius:"5px",
+           height:"fit-content"
         }}
       >
         <MoreVertIcon />
       </IconButton>
+
       <Menu
         anchorEl={anchorEl}
         open={open}

@@ -105,6 +105,8 @@ export default function ListApply() {
                       {app?.job?.title.length > 28 ? "..." : null}
                     </Typography>
 
+                   
+
 
                     {/* location */}
                     <Typography
@@ -176,75 +178,9 @@ export default function ListApply() {
                   }}
                 />
                   </Box>
+                   <MenuApply JobId={app?.job?._id} />
 
-                  {/* <Box
-                sx={{
-                  height: "100%",
-                  width: "50%",
-
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                }}
-              >
-                <Chip
-                  label={`• ${app?.status}`}
-                  sx={{
-                    fontSize: "0.9rem",
-                    borderRadius: "8px",
-                    fontFamily: "system-ui",
-                    color:
-                      app?.status == "Pending"
-                        ? "#F59E0B"
-                        : app?.status == "Accepted"
-                          ? "#10B981"
-                          : app?.status == "Interview"
-                            ? "#8B5CF6"
-                            : app?.status == "Rejected"
-                              ? "#EF4444"
-                              : app?.status == "Under review"
-                                ? "#3B82F6"
-                                : null,
-
-                    bgcolor:
-                      app?.status == "Pending"
-                        ? "#FEF3C7"
-                        : app?.status == "Accepted"
-                          ? "#D1FAE5"
-                          : app?.status == "Interview"
-                            ? "#EDE9FE"
-                            : app?.status == "Rejected"
-                              ? "#FEE2E2"
-                              : app?.status == "Under review"
-                                ? "#DBEAFE"
-                                : null,
-                    fontWeight: 600,
-                  }}
-                />
-
-                <Box
-                  sx={{
-                    display: "flex",
-                    width: "40%",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                  }}
-                >
-                  <Typography
-                    sx={{
-                      fontSize: "0.8rem",
-                      fontWeight: 600,
-                      fontFamily: "monospace",
-                      color: "#02020db4",
-                      mb: 0.5,
-                    }}
-                  >
-                    {format(new Date(app?.createdAt), "MMM dd, yyyy")}
-                  </Typography>
-
-                  <MenuApply JobId={app?.job?._id} />
-                </Box>
-              </Box> */}
+                
 
 
 
