@@ -58,7 +58,7 @@ export default function ModalWarning ({JobId,open, setOpen}){
       >
         <Card
           sx={{
-            width: "28rem",
+            width: "95%",
             height: "18rem",
             outline: "none",
             display: "flex",
@@ -91,8 +91,8 @@ export default function ModalWarning ({JobId,open, setOpen}){
               <RiDeleteBinLine  style={{fontSize: 60, color: "#ef4444",}}/>
             </Badge></Box>
 
-            <Typography sx={{textAlign:"center",fontWeight:600}}>Cancel Application?</Typography>
-            <Typography sx={{textAlign:"center",width:"85%",fontSize:"0.8rem"}}>Are you sure you want to cancel your application for this job? Thid action cannot be undone.</Typography>
+            <Typography sx={{textAlign:"center",fontWeight:600,fontFamily:"monospace"}}>Cancel Application?</Typography>
+            <Typography sx={{textAlign:"center",width:"85%",fontSize:"0.8rem",fontFamily:"monospace"}}>Are you sure you want to cancel your application for this job? Thid action cannot be undone.</Typography>
 
 
 
@@ -105,7 +105,7 @@ export default function ModalWarning ({JobId,open, setOpen}){
 
           <Box
             sx={{
-              height: "25%",
+              height: "4rem",
               width: "100%",
               display: "flex",
               justifyContent: "space-between",
@@ -118,12 +118,10 @@ export default function ModalWarning ({JobId,open, setOpen}){
             <Button
              onClick={()=>setOpen(false)}
               sx={{
-                height: "70%",
-                textTransform: "none",
+                height: "70%",   textTransform: "none",
                 color: "#080616cf",
-                border: "solid 1px #08041d53",
-                fontFamily: "system-ui",
-                fontWeight: 400,
+                border: "solid 1px #08041d53",fontFamily:"monospace",
+                fontWeight: 600,fontSize:"0.8rem"
               }}
             >
               Keep Application
@@ -134,12 +132,11 @@ export default function ModalWarning ({JobId,open, setOpen}){
                 height: "70%",
                 textTransform: "none",
                 color: "#ffffff",
-                bgcolor: "#bf0000c6",
-                fontFamily: "system-ui",
-                fontWeight: 400,
+                bgcolor: "#bf0000c6",fontFamily:"monospace",
+                fontWeight: 600,fontSize:"0.8rem"
               }}
             >
-              Yes, Cancel Application
+             Cancel Application
             </Button>
           </Box>
         </Card>

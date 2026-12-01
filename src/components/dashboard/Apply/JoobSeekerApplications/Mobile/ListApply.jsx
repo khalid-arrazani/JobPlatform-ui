@@ -223,7 +223,9 @@ export default function ListApply() {
                     }}
                   >
                     {" "}
-                    about 23 hours ago
+                    {formatDistanceToNow(new Date(app?.createdAt), {
+                    addSuffix: true,
+                  })}
                   </Typography>
                 </Box>
 
