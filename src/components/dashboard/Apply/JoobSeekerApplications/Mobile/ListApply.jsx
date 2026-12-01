@@ -1,10 +1,10 @@
-import { Card, Typography, Box, Avatar, Chip } from "@mui/material";
+import { Card, Typography, Box, Avatar, Chip,Stack } from "@mui/material";
 
 import { formatDistanceToNow, format } from "date-fns";
 import MenuApply from "./Menu";
 import NoApplyFound from "./EmptyList/NoApplyFound";
 import { useApply } from "../../../../../logic/context/ApplyContext";
-
+import { millify } from "millify";
 export default function ListApply() {
   const { ...state } = useApply();
 
@@ -78,7 +78,11 @@ export default function ListApply() {
                   />
                 </Box>
 
+
+                {/* job info */}
+
                 <Box sx={{ height: "auto", flex: 1, display: "flex" }}>
+
                   <Box
                     sx={{
                       height: "100%",
@@ -88,9 +92,6 @@ export default function ListApply() {
                       justifyContent: "center",
                     }}
                   >
-
-
-
                     {/* titel */}
                     <Typography
                       sx={{
@@ -128,6 +129,52 @@ export default function ListApply() {
                     >
                       {app?.job?.location}
                     </Typography>
+
+
+                     <Stack direction="row" spacing={1}>
+                  <Chip
+                    label={app?.job?.jobType}
+                    size="small"
+                    sx={{
+                      fontSize: "0.88rem",
+                      height: "22px",
+                      bgcolor: "#d8f3ff",
+                      borderRadius: "5px",
+                      color: "#013578bf",
+                      fontWeight: 600,
+                      fontFamily: "monospace",
+                    }}
+                  />
+
+                  <Chip
+                    label={app?.job?.workMode}
+                    size="small"
+                    sx={{
+                      fontSize: "0.88rem",
+                      height: "22px",
+                      bgcolor: "#f6d8ff",
+                      color: "#6f0779ba",
+                      borderRadius: "5px",
+                      fontWeight: 600,
+                      fontFamily: "monospace",
+                    }}
+                  />
+                </Stack>
+
+                <Chip
+                  size="small"
+                  label={`${millify(app?.job?.minSalary)} - ${millify(app?.job?.maxSalary)} ${app?.job?.salaryCurrency} / ${app?.job?.salaryPeriod}`}
+                  sx={{
+                    fontSize: "0.8rem",
+                    height: "22px",
+                    bgcolor: "#d8ffded8",
+                    color: "#077912ba",
+                    borderRadius: "5px",
+                    fontWeight: 600,
+                    fontFamily: "monospace",
+                    mt: 0.8,
+                  }}
+                />
                   </Box>
 
                   {/* <Box
@@ -198,9 +245,16 @@ export default function ListApply() {
                   <MenuApply JobId={app?.job?._id} />
                 </Box>
               </Box> */}
+
+
+
                 </Box>
               </Box>
 
+
+
+
+               {/* bottom content */}
               <Box sx={{ width: "100%", height: "3.5rem", display: "flex",boxSizing:"border-box"}}>
 
                 <Box
