@@ -63,6 +63,7 @@ export default function ApplicationsJsMobile() {
             count={state?.ListApply?.totalPages}
             sx={{
               alignSelf: "center",
+              mt:"auto"
             }}
           />
         </Box>
