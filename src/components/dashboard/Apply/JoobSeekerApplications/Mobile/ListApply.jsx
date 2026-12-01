@@ -71,7 +71,7 @@ export default function ListApply() {
                       width: "4.5rem",
                       height: "4.5rem",
                       borderRadius: "10px",
-                      bgcolor: "#ddddddc1",
+                      bgcolor: "#f2f2f2f0",
                       p: 1,
                       boxSizing: "border-box",
                     }}
