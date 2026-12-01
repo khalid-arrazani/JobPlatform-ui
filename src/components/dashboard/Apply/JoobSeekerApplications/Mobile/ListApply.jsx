@@ -5,7 +5,7 @@ import MenuApply from "./Menu";
 import NoApplyFound from "./EmptyList/NoApplyFound";
 import { useApply } from "../../../../../logic/context/ApplyContext";
 import { millify } from "millify";
-export default function ListApply() {
+export default function ListApply({pagination}) {
   const { ...state } = useApply();
 
   return (
@@ -13,10 +13,9 @@ export default function ListApply() {
       <Box
         sx={{
           width: "100%",
-          height: "100%",
+          height: "auto",
           boxSizing: "border-box",
           placeItems: "center",
-          overflow: "auto",
         }}
       >
         {state?.ListApply?.hasApply ? (
@@ -285,10 +284,11 @@ export default function ListApply() {
             </Card>
           ))
 
-          
+
         ) : (
           <NoApplyFound />
         )}
+    
       </Box>
     </>
   );

@@ -2,10 +2,8 @@ import { Box, TextField, InputAdornment, Autocomplete } from "@mui/material";
 
 import Pagination from "@mui/material/Pagination";
 
-
 import { Search } from "lucide-react";
- 
- 
+
 import { useEffect, useState } from "react";
 
 import NoJobsYet from "./emptyList/NoJobsYet";
@@ -17,43 +15,37 @@ import SkeletonJobs from "./SkeletonJobs";
 import CardJobs from "./CardJobs";
 import { useJob } from "../../../../logic/context/JobContext";
 
-
-
 export default function Footer() {
-  
   const [search, setSearch] = useState("");
-  const {myJobsLoading, felterData, setFelterData, ...state } = useJob();
-
-  
+  const { myJobsLoading, felterData, setFelterData, ...state } = useJob();
 
   const handleChange = (event, value) => {
     setFelterData((prev) => ({ ...prev, page: value }));
   };
 
   useEffect(() => {
-  const timeout = setTimeout(() => {
-    setFelterData(prev => {
-      if (prev.search === search) return prev;
+    const timeout = setTimeout(() => {
+      setFelterData((prev) => {
+        if (prev.search === search) return prev;
 
-      return {
-        ...prev,
-        search,
-        page: 1,
-      };
-    });
-  }, 500);
+        return {
+          ...prev,
+          search,
+          page: 1,
+        };
+      });
+    }, 500);
 
-  return () => clearTimeout(timeout);
-}, [search]);
+    return () => clearTimeout(timeout);
+  }, [search]);
 
   const handleSearch = (e) => {
     setSearch(e.target.value);
   };
 
-
   const page = myJobsLoading ? (
     <SkeletonJobs />
-  ) :!state.MyJobs?.hasJobs ? (
+  ) : !state.MyJobs?.hasJobs ? (
     <NoJobsYet />
   ) : state.MyJobs?.jobs.length === 0 && search ? (
     <NoSearchResults />
@@ -63,7 +55,9 @@ export default function Footer() {
     <NoClosedJobsYet />
   ) : felterData.status === "draft" && state.MyJobs?.jobs.length === 0 ? (
     <NoDraftsJobsYet />
-  ): <CardJobs />
+  ) : (
+    <CardJobs />
+  );
 
   return (
     <>
@@ -71,11 +65,11 @@ export default function Footer() {
         sx={{
           width: "100%",
           height: "74%",
-         
+
           display: "flex",
           flexDirection: "column",
           boxSizing: "border-box",
-          px:1
+          px: 1,
         }}
       >
         <Box
@@ -90,21 +84,22 @@ export default function Footer() {
               background: "#a1a2d87f",
               borderRadius: "20px",
             },
-            display:"flex",
-            flexDirection:"column",boxSizing:"border-box",pb:"2.5rem"
-            
-
-            
+            display: "flex",
+            flexDirection: "column",
+            boxSizing: "border-box",
+            pb: "2.5rem",
           }}
         >
           {/* filter and search */}
           <Box
             sx={{
               width: "100%",
-            
-              my: 1, display: "flex",
+
+              my: 1,
+              display: "flex",
               justifyContent: "space-between",
-              flexDirection:"column",gap:0.5
+              flexDirection: "column",
+              gap: 0.5,
             }}
           >
             <TextField
@@ -116,9 +111,11 @@ export default function Footer() {
               value={search}
               placeholder="Search Jobs..."
               sx={{
-                 
                 borderRadius: "20px",
-                "& .MuiInputBase-root": { borderRadius: "8px",fontFamily:"monospace" }
+                "& .MuiInputBase-root": {
+                  borderRadius: "8px",
+                  fontFamily: "monospace",
+                },
               }}
               slotProps={{
                 input: {
@@ -135,11 +132,13 @@ export default function Footer() {
               size="small"
               fullWidth
               sx={{
-                
                 "& .MuiAutocomplete-clearIndicator": {
                   display: "none",
                 },
-                "& .MuiInputBase-root": { borderRadius: "8px",fontFamily:"monospace" }
+                "& .MuiInputBase-root": {
+                  borderRadius: "8px",
+                  fontFamily: "monospace",
+                },
               }}
               options={["Newest First", "Oldest First"]}
               value={felterData.sort}
@@ -161,25 +160,24 @@ export default function Footer() {
           </Box>
 
           <Box
-          sx={{display:"flex",flexDirection:"column",justifyContent:"space-between",flex:1,alignItems:"center"}}
-          
+            sx={{
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "space-between",
+              flex: 1,
+              alignItems: "center",
+            }}
           >
-          {page}
-          
+            {page}
 
-        <Pagination
-            onChange={handleChange}
-            page={felterData.page}
-            count={state?.MyJobs?.totalPages}
-            sx={{mb:"0.6rem"}}
-          />
-          
+            <Pagination
+              onChange={handleChange}
+              page={felterData.page}
+              count={state?.MyJobs?.totalPages}
+              sx={{ mb: "0.6rem" }}
+            />
           </Box>
         </Box>
-
-        
-          
-     
       </Box>
     </>
   );
