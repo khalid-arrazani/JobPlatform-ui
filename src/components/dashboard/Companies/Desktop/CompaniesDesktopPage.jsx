@@ -15,17 +15,12 @@ export default function CompaniesDesktopPage() {
   const [companies, setCompanies] = useState(null);
   const [loading, setLoading] = useState(false);
 
-
-
-
   const [filter, setFilter] = useState({
     search: "",
     page: "",
   });
 
-
   const [search, setSearch] = useState("");
-
 
   const FetchCompanies = async () => {
     setLoading(true);
@@ -39,39 +34,29 @@ export default function CompaniesDesktopPage() {
     }
   };
 
-
-
-
   useEffect(() => {
     FetchCompanies();
   }, []);
 
-
- useEffect(() => {
+  useEffect(() => {
     FetchCompanies();
   }, [filter]);
 
+  useEffect(() => {
+    const timeout = setTimeout(() => {
+      setFilter((prev) => {
+        if (prev.search === search) return prev;
 
- useEffect(() => {
-  const timeout = setTimeout(() => {
+        return {
+          ...prev,
+          search,
+          page: 1,
+        };
+      });
+    }, 500);
 
-    setFilter(prev => {
-      if (prev.search === search) return prev;
-
-      return {
-        ...prev,
-        search,
-        page: 1
-      };
-
-    });
-
-  }, 500);
-
-  return () => clearTimeout(timeout);
-
- }, [search]);
-
+    return () => clearTimeout(timeout);
+  }, [search]);
 
   return (
     <>
@@ -131,7 +116,6 @@ export default function CompaniesDesktopPage() {
                   page: page,
                 }));
               }}
-
             />
           </Stack>
         </Box>
