@@ -51,6 +51,7 @@ export default function MenuApply({ JobId }) {
           bgcolor: "#f5f5f5",
           borderRadius: "5px",
           height: "fit-content",
+          mr:1
         }}
       >
         <MoreVertIcon />
