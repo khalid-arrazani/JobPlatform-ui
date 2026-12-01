@@ -20,6 +20,9 @@ export default function ListApply() {
         }}
       >
         {state?.ListApply?.hasApply ? (
+
+
+
           state?.ListApply?.applications?.map((app) => (
             <Card
               sx={{
@@ -281,6 +284,8 @@ export default function ListApply() {
               </Box>
             </Card>
           ))
+
+          
         ) : (
           <NoApplyFound />
         )}
