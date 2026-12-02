@@ -66,9 +66,11 @@ export default function CompaniesMobilePage() {
           width: "100%",
           bgcolor: "#fafdff",
           boxSizing: "border-box",
-          display:"flex"
+          display:"flex",
+          flexDirection:"column"
         }}
       >
+         
         <Box
           sx={{
             height: "auto",
@@ -82,34 +84,28 @@ export default function CompaniesMobilePage() {
 
         <Box
           sx={{
-            height: "63%",
             width: "100%",
-            bgcolor: "#feffff",
+            flex: 1,
             boxSizing: "border-box",
-            p: 2,
-           
+            placeItems: "center",
+            overflow: "auto",
+         
             display: "flex",
-            flexWrap: "wrap",
-            justifyContent: "space-evenly",
-            gap: 1,
-          }}
-        >
-          {loading ? <LoadingList /> : <CardCompanies companies={companies} />}
-        </Box>
+            flexDirection: "column",
+            gap: 2,
 
-        <Box
-          sx={{
-            height: "12%",
-            width: "100%",
-            bgcolor: "#feffff",
-            display: "flex",
-            justifyContent: "center",
-            alignItems: "center",
-            boxSizing: "border-box",
+            pb:"6rem"
           }}
         >
-          <Stack>
+          
+          {loading ? <LoadingList /> : <CardCompanies companies={companies} />}
+
+
             <Pagination
+             sx={{
+              alignSelf: "center",
+              mt:"auto"
+            }}
               count={companies?.totalPages || 0}
               onChange={(event, page) => {
                 setFilter((prev) => ({
@@ -118,8 +114,14 @@ export default function CompaniesMobilePage() {
                 }));
               }}
             />
-          </Stack>
+   
+
+
+
+
         </Box>
+
+      
 
       </Box>
     </>
