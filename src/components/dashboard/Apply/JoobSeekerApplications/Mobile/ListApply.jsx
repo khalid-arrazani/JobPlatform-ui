@@ -182,7 +182,6 @@ export default function ListApply({pagination}) {
                   }}
                 />
                   </Box>
-                  
                    <MenuApply JobId={app?.job?._id} />
 
                 

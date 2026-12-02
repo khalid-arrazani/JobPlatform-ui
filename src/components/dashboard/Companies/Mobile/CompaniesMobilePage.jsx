@@ -62,12 +62,12 @@ export default function CompaniesMobilePage() {
     <>
       <Box
         sx={{
-          height: "100%",
+        flex:1,
           width: "100%",
           bgcolor: "#fafdff",
           boxSizing: "border-box",
           display:"flex",
-          flexDirection:"column"
+          minHeight: 0,flexDirection:"column"
         }}
       >
          
@@ -89,11 +89,11 @@ export default function CompaniesMobilePage() {
             boxSizing: "border-box",
             placeItems: "center",
             overflow: "auto",
-         
             display: "flex",
             flexDirection: "column",
-            gap: 1,
-            pb:"6rem"
+           
+            pb:"6rem",   minHeight: 0,
+            gap:2
           }}
         >
           

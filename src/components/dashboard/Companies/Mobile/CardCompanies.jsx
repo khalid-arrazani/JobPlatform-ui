@@ -15,7 +15,7 @@ const navigate = useNavigate();
   return (
     <>
       {companies?.JobsWithApply?.map((company) => (
-        <Card
+        <Box
           key={company.name}
           sx={{
             borderRadius: "1rem",
@@ -32,7 +32,7 @@ const navigate = useNavigate();
               boxShadow: "0 0.4rem 1rem rgba(0,0,0,0.10)",
             },
             width: "90%",
-            border:"solid 1px #9e9e9e3d",mt:1
+            border:"solid 1px #9e9e9e3d",mt:1,bgcolor:"#fff"
           }}
           
         >
@@ -108,9 +108,9 @@ const navigate = useNavigate();
           >
             View Company
           </Button>
-        </Card>
+        </Box>
       ))}{companies?.JobsWithApply?.map((company) => (
-        <Card
+        <Box
           key={company.name}
           sx={{
             borderRadius: "1rem",
@@ -203,9 +203,9 @@ const navigate = useNavigate();
           >
             View Company
           </Button>
-        </Card>
+        </Box>
       ))}{companies?.JobsWithApply?.map((company) => (
-        <Card
+        <Box
           key={company.name}
           sx={{
             borderRadius: "1rem",
@@ -298,7 +298,7 @@ const navigate = useNavigate();
           >
             View Company
           </Button>
-        </Card>
+        </Box>
       ))}
     </>
   );
