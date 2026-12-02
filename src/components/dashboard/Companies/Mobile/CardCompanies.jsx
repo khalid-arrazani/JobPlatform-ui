@@ -1,4 +1,4 @@
-import { Box, Card, Avatar, Typography, Button } from "@mui/material";
+import { Box , Avatar, Typography, Button } from "@mui/material";
 import { useNavigate } from "react-router-dom";
 
 
