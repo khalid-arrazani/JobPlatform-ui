@@ -134,7 +134,7 @@ export default function CompanyCard({ search, setSearch }) {
             
             width: "100%",
             
-            mt: 1,
+            mt: 2,
             border: "solid 1px #ddd",
             boxSizing: "border-box",
           }}

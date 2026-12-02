@@ -70,14 +70,15 @@ export default function CompaniesMobilePage() {
       >
         <Box
           sx={{
-            height: "25%",
+            height: "auto",
             width: "100%",
-            bgcolor: "#feffff",
+      
             boxSizing: "border-box",
           }}
         >
           <CardFilterAndSearch setSearch={setSearch} search={search} />
         </Box>
+        
 
         <Box
           sx={{
