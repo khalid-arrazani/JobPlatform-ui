@@ -31,7 +31,7 @@ const navigate = useNavigate();
               transform: "translateY(-0.2rem)",
               boxShadow: "0 0.4rem 1rem rgba(0,0,0,0.10)",
             },
-            width: "20%",
+            width: "90%",
             border:"solid 1px #9e9e9e3d"
           }}
           style={{ minWidth: "190px", maxWidth: "250px" }}
