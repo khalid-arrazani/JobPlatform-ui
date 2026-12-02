@@ -14,7 +14,7 @@ export default function CompanyCard({ search, setSearch }) {
         alignItems: "center",
       }}
     >
-      <Box sx={{ width: "75%", m: 1 }}>
+      <Box sx={{ width: "100%"}}>
         <Typography
           variant="h4"
           sx={{ color: "#03021bcf", fontWeight: 600, fontFamily: "monospace" }}
