@@ -1,5 +1,6 @@
 import { useMediaQuery } from "@mui/material";
 import CompaniesDesktopPage from "./Desktop/CompaniesDesktopPage";
+import CompaniesMobilePage from "./Mobile/CompaniesMobilePage";
 
 export default function CompaniesPage() {
  
@@ -8,7 +9,7 @@ export default function CompaniesPage() {
 
   return (
     <>
-      {isMobile ? null : <CompaniesDesktopPage />}
+      {isMobile ? <CompaniesMobilePage/> : <CompaniesDesktopPage />}
     </>
   );
 }
