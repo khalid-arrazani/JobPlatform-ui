@@ -72,13 +72,12 @@ export default function CompaniesMobilePage() {
           sx={{
             height: "auto",
             width: "100%",
-      
             boxSizing: "border-box",
           }}
         >
           <CardFilterAndSearch setSearch={setSearch} search={search} />
         </Box>
-        
+
 
         <Box
           sx={{
@@ -87,7 +86,7 @@ export default function CompaniesMobilePage() {
             bgcolor: "#feffff",
             boxSizing: "border-box",
             p: 2,
-            border: "solid 1px #dddddd87",
+           
             display: "flex",
             flexWrap: "wrap",
             justifyContent: "space-evenly",
