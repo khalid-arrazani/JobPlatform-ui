@@ -93,7 +93,6 @@ export default function CompaniesMobilePage() {
             display: "flex",
             flexDirection: "column",
             gap: 1,
-
             pb:"6rem"
           }}
         >
