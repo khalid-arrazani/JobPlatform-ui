@@ -66,6 +66,7 @@ export default function CompaniesMobilePage() {
           width: "100%",
           bgcolor: "#fafdff",
           boxSizing: "border-box",
+          display:"flex"
         }}
       >
         <Box
@@ -119,6 +120,7 @@ export default function CompaniesMobilePage() {
             />
           </Stack>
         </Box>
+
       </Box>
     </>
   );
