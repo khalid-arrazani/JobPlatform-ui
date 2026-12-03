@@ -50,6 +50,7 @@ export default function JobList({ handleChange }) {
           ),
         },
       }));
+      
       setSnackBar({
         open: true,
         message: savejobs?.message,
