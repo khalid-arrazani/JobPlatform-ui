@@ -160,7 +160,7 @@ export default function JobList({ handleChange }) {
                     {job?.title.length >= 60 ? "..." : null}
                   </Typography>
                   <Chip
-                    label={formatDistanceToNow(new Date(job.createdAt), {
+                    label={formatDistanceToNow(new Date(job?.createdAt), {
                       addSuffix: true,
                     })}
                     size="small"
