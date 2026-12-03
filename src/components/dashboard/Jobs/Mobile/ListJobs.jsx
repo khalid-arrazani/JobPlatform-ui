@@ -311,7 +311,7 @@ export default function JobList({ handleChange }) {
           </Card>
         ))}
 
-        {jobs?.JobInfo?.jobs?.map((job) => {
+        {jobs?.JobInfo?.jobs.map((job) => {
           const [loading, setLoading] = useState(false);
           const [saved, setSaved] = useState(true);
 
@@ -672,7 +672,7 @@ export default function JobList({ handleChange }) {
                 </Box>
               </Box>
             </Box>
-          );
+          )
         })}
 
         <Pagination
