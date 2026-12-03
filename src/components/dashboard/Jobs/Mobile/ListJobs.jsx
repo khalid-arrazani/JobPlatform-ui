@@ -98,15 +98,10 @@ export default function JobList({ handleChange }) {
           boxSizing: "border-box",
           position: "relative",
           pt: 0.3,
-          px:1
+          px: 1,
         }}
-      > 
-        
-
+      >
         {jobs?.JobInfo?.jobs.map((job) => {
-          
-       
-
           return (
             <Box
               key={job._id}
@@ -124,7 +119,7 @@ export default function JobList({ handleChange }) {
                   transform: "translateY(-4px)",
                   boxShadow: "0 8px 20px rgba(0, 0, 0, 0.06)",
                 },
-                my:0.5,
+                my: 0.5,
                 flexDirection: "column",
               }}
             >
@@ -244,7 +239,6 @@ export default function JobList({ handleChange }) {
                         </svg>
                       )}
                     </IconButton> */}
-
                   </Box>
                   <Box sx={{ display: "flex", gap: 0.8, alignItems: "center" }}>
                     <Typography
@@ -407,9 +401,8 @@ export default function JobList({ handleChange }) {
                   />
 
                   <Button
-                    onClick={() => {
-                      openJob(job._id);
-                    }}
+                     data-id={job._id}
+                    onClick={openJob}
                     sx={{
                       height: "30px",
                       color: "#5911b1",
@@ -451,7 +444,7 @@ export default function JobList({ handleChange }) {
                 </Box>
               </Box>
             </Box>
-          )
+          );
         })}
 
         <Pagination
@@ -464,7 +457,6 @@ export default function JobList({ handleChange }) {
     </>
   );
 }
-
 
 // {jobs?.JobInfo?.jobs.map((job) => (
 //           <Card
