@@ -329,7 +329,7 @@ export default function JobList({ handleChange }) {
             } finally {
               setLoading(false);
             }
-          };
+          }; 
 
           return (
             <Box
