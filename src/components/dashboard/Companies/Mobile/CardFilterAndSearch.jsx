@@ -99,7 +99,7 @@ export default function CompanyCard({ search, setSearch }) {
             fontFamily: "monospace",
           }}
         >
-          Saved Jobs
+          Companies
         </Typography>
       </Box>
       <Typography
@@ -110,7 +110,7 @@ export default function CompanyCard({ search, setSearch }) {
           fontFamily: "monospace",
         }}
       >
-        Jobs you've saved for later.
+       Discover top companies and explore their open positions .
       </Typography>
 
       <Box
