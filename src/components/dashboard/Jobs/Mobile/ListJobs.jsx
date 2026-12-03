@@ -27,6 +27,8 @@ export default function JobList({ handleChange }) {
   const { ...state } = useJob();
   const { setSnackBar } = useAuth();
 
+  console.log(state);
+
   const [loading, setLoadin] = useState([]);
 
   const [jobs, setJobs] = useState();
@@ -198,14 +200,14 @@ export default function JobList({ handleChange }) {
                       {job?.title || "-----------------------"}
                     </Typography>
 
-                    {/* <IconButton sx={{ p: 0.1 }} onClick={saveJobs}>
+                    <IconButton sx={{ p: 0.1 }}  data-id={job._id} onClick={saveJob}>
                       {loading.includes(job._id) ? (
                         <CircularProgress
                           enableTrackSlot
                           size="30px"
                           aria-label="Loading…"
                         />
-                      ) : saved ? (
+                      ) : job.isSaved ? (
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           fill="none"
@@ -249,7 +251,7 @@ export default function JobList({ handleChange }) {
                           ></path>
                         </svg>
                       )}
-                    </IconButton> */}
+                    </IconButton>
                   </Box>
                   <Box sx={{ display: "flex", gap: 0.8, alignItems: "center" }}>
                     <Typography
