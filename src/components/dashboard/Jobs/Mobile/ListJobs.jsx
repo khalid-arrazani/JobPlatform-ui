@@ -312,27 +312,8 @@ export default function JobList({ handleChange }) {
         ))}
 
         {jobs?.JobInfo?.jobs.map((job) => {
-
-          const [loading, setLoading] = useState(false);
-          const [saved, setSaved] = useState(true);
-
-          const saveJobs = async () => {
-            const jobId = job._id;
-            setLoading(true);
-            try {
-              const savejobs = await toggleSaveJob({
-                jobId,
-              });
-              setSaved(savejobs?.saved);
-            } catch (error) {
-              console.log(error?.response?.data?.message);
-            } finally {
-              setLoading(false);
-            }
-          }; 
-
-
-          
+         const [loading , setLoading] = useState(false)
+       
 
           return (
             <Box
@@ -419,7 +400,7 @@ export default function JobList({ handleChange }) {
                       {job?.title || "-----------------------"}
                     </Typography>
 
-                    <IconButton sx={{ p: 0.1 }} onClick={saveJobs}>
+                    {/* <IconButton sx={{ p: 0.1 }} onClick={saveJobs}>
                       {loading ? (
                         <CircularProgress
                           enableTrackSlot
@@ -470,7 +451,7 @@ export default function JobList({ handleChange }) {
                           ></path>
                         </svg>
                       )}
-                    </IconButton>
+                    </IconButton> */}
 
                   </Box>
                   <Box sx={{ display: "flex", gap: 0.8, alignItems: "center" }}>
