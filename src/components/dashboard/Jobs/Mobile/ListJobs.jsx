@@ -316,7 +316,9 @@ export default function JobList({ handleChange }) {
           const [loading, setLoading] = useState(false);
           const [saved, setSaved] = useState(true);
 
-          const saveJob = async () => {
+
+
+          const saveJobs = async () => {
             const jobId = job._id;
             setLoading(true);
             try {
@@ -330,6 +332,9 @@ export default function JobList({ handleChange }) {
               setLoading(false);
             }
           }; 
+
+
+          
 
           return (
             <Box
@@ -416,7 +421,7 @@ export default function JobList({ handleChange }) {
                       {job?.title || "-----------------------"}
                     </Typography>
 
-                    <IconButton sx={{ p: 0.1 }} onClick={saveJob}>
+                    <IconButton sx={{ p: 0.1 }} onClick={saveJobs}>
                       {loading ? (
                         <CircularProgress
                           enableTrackSlot
