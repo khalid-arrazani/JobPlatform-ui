@@ -27,7 +27,7 @@ export default function JobList({ handleChange }) {
   const { ...state } = useJob();
   const { setSnackBar } = useAuth();
 
-  const [loading ,setLoadin] = useState([])
+  const [loading, setLoadin] = useState([]);
 
   const [jobs, setJobs] = useState();
   const navigate = useNavigate();
@@ -37,7 +37,15 @@ export default function JobList({ handleChange }) {
   }, [state?.JobInfo]);
 
   const saveJob = async (e) => {
+
+
     const jobId = e.currentTarget.dataset.id;
+
+
+
+
+    setLoadin((prev) => (prev.includes(jobId) ? prev : [...prev, jobId]));
+
     
     try {
       const savejobs = await toggleSaveJob({
@@ -404,7 +412,7 @@ export default function JobList({ handleChange }) {
                   />
 
                   <Button
-                     data-id={job._id}
+                    data-id={job._id}
                     onClick={openJob}
                     sx={{
                       height: "30px",
