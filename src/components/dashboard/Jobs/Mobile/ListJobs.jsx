@@ -414,7 +414,7 @@ export default function JobList({ handleChange }) {
                     >
                       {job?.title || "-----------------------"}
                     </Typography>
-                    <IconButton sx={{ p: 0.1 }} onClick={saveJob}>
+                    {/* <IconButton sx={{ p: 0.1 }} onClick={saveJob}>
                       {loading ? (
                         <CircularProgress
                           enableTrackSlot
@@ -465,7 +465,7 @@ export default function JobList({ handleChange }) {
                           ></path>
                         </svg>
                       )}
-                    </IconButton>
+                    </IconButton> */}
                   </Box>
                   <Box sx={{ display: "flex", gap: 0.8, alignItems: "center" }}>
                     <Typography
