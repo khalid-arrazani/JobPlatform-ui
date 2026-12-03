@@ -312,7 +312,7 @@ export default function JobList({ handleChange }) {
         ))}
 
         {jobs?.JobInfo?.jobs.map((job) => {
-         const [loading , setLoading] = useState(false)
+          
        
 
           return (
