@@ -323,7 +323,7 @@ export default function JobList({ handleChange }) {
               const savejobs = await toggleSaveJob({
                 jobId,
               });
-              setSaved(savejobs.saved);
+              setSaved(savejobs?.saved);
             } catch (error) {
               console.log(error?.response?.data?.message);
             } finally {
@@ -415,7 +415,7 @@ export default function JobList({ handleChange }) {
                     >
                       {job?.title || "-----------------------"}
                     </Typography>
-                    
+
                     <IconButton sx={{ p: 0.1 }} onClick={saveJob}>
                       {loading ? (
                         <CircularProgress
