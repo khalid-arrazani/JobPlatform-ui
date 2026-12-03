@@ -46,7 +46,7 @@ export default function JobList({ handleChange }) {
 
     setLoadin((prev) => (prev.includes(jobId) ? prev : [...prev, jobId]));
 
-    
+
     try {
       const savejobs = await toggleSaveJob({
         jobId,
@@ -199,7 +199,7 @@ export default function JobList({ handleChange }) {
                     </Typography>
 
                     {/* <IconButton sx={{ p: 0.1 }} onClick={saveJobs}>
-                      {loading ? (
+                      {loading.includes(job._id) ? (
                         <CircularProgress
                           enableTrackSlot
                           size="30px"
