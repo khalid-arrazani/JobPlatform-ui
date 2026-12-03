@@ -312,6 +312,7 @@ export default function JobList({ handleChange }) {
         ))}
 
         {jobs?.JobInfo?.jobs.map((job) => {
+
           const [loading, setLoading] = useState(false);
           const [saved, setSaved] = useState(true);
 
@@ -414,6 +415,7 @@ export default function JobList({ handleChange }) {
                     >
                       {job?.title || "-----------------------"}
                     </Typography>
+                    
                     <IconButton sx={{ p: 0.1 }} onClick={saveJob}>
                       {loading ? (
                         <CircularProgress
@@ -466,6 +468,7 @@ export default function JobList({ handleChange }) {
                         </svg>
                       )}
                     </IconButton>
+
                   </Box>
                   <Box sx={{ display: "flex", gap: 0.8, alignItems: "center" }}>
                     <Typography
