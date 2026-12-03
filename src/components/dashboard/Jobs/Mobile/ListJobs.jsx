@@ -316,8 +316,6 @@ export default function JobList({ handleChange }) {
           const [loading, setLoading] = useState(false);
           const [saved, setSaved] = useState(true);
 
-
-
           const saveJobs = async () => {
             const jobId = job._id;
             setLoading(true);
