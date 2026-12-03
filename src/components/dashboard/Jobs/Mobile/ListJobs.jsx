@@ -37,6 +37,10 @@ export default function JobList({ handleChange }) {
   const saveJob = async (e) => {
     const jobId = e.currentTarget.dataset.id;
     try {
+      const savejobs = await toggleSaveJob({
+        jobId,
+      });
+
       setJobs((prev) => ({
         ...prev,
         JobInfo: {
@@ -46,10 +50,6 @@ export default function JobList({ handleChange }) {
           ),
         },
       }));
-
-      const savejobs = await toggleSaveJob({
-        jobId,
-      });
       setSnackBar({
         open: true,
         message: savejobs?.message,
