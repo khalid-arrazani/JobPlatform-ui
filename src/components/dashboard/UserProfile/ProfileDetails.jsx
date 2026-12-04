@@ -9,7 +9,7 @@ import {
 
 import MyProfilePagejs from "./JobSeekerProfile/JobSeekerProfilePage";
 
-import RecruiterProfilePage from "./RecruiterProfile/RecruiterProfilePage";
+import RecruiterProfilePage from "./RecruiterProfile/Desktop/RecruiterProfileDesktop";
 import LoadingPage from "./LoadingPage";
 
 export default function ProfileDetails() {
