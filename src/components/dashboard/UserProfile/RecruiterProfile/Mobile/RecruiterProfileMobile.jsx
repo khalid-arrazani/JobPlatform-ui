@@ -137,28 +137,28 @@ export default function RecruiterProfileMobile({data}) {
           {/* lower */}
           <Box sx={{ width: "100%", boxSizing: "border-box", px: 2 }}>
             {/* Info */}
-            <Info state={data} />
+            {/* <Info state={data} /> */}
 
             {/* more info */}
-            <More_Info state={data} />
+            {/* <More_Info state={data} /> */}
 
             {/* Hiring_Focus */}
-            <Hiring_Focus  state={data} />
+            {/* <Hiring_Focus  state={data} /> */}
 
             {/* About me */}
-            <About_Me state={data} />
+            {/* <About_Me state={data} /> */}
 
             {/* Experience */}
-            <Experience state={data} />
+            {/* <Experience state={data} /> */}
 
             {/* Education */}
-            <Education state={data} />
+            {/* <Education state={data} /> */}
 
             {/* Social Links */}
-            <Social_Links state={data} />
+            {/* <Social_Links state={data} /> */}
 
             {/* Skills */}
-            <Skills state={data} />
+            {/* <Skills state={data} /> */}
 
           </Box>
 
