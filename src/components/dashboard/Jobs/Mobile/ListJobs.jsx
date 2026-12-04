@@ -233,11 +233,7 @@ export default function JobList({ handleChange }) {
                           height={22}
                           width={22}
                         >
-                          <desc>
-                            {
-                              "\n    Bookmark 1 Streamline Icon: https://streamlinehq.com\n  "
-                            }
-                          </desc>
+                         
                           <path
                             fill="#8816da8d"
                             fillRule="evenodd"
