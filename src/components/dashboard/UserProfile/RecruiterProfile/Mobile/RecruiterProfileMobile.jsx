@@ -31,6 +31,7 @@ import MobileNavbar from "../../../NavBar/variants/MobileNavbar/MobileNavbar";
 
 
 export default function RecruiterProfileMobile() {
+  
   const { ...state } = useContext(ProfileContext);
 
   const [open, setOpen] = useState(false);
