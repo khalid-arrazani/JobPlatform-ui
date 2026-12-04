@@ -5,8 +5,7 @@ import {
   IconButton,
   Drawer,
 } from "@mui/material";
-import logoTitle from "../../../../assets/Logo/logo.png";
-import KeyboardArrowRightIcon from "@mui/icons-material/KeyboardArrowRight";
+
 
 
 
@@ -16,7 +15,7 @@ import { useContext, useState } from "react";
 
 import EditInfoModal from "./Edit Profile Info/EditInfoModal";
 import UploadProfilePhoto from "./UploadProfilePhoto";
-import { ProfileContext } from "../../../../logic/context/profileContext";
+
 import Info from "./InfoProfile/Info";
 import More_Info from "./InfoProfile/More Info";
 
@@ -26,13 +25,14 @@ import Education from "./InfoProfile/Education";
 import Social_Links from "./InfoProfile/Social Links";
 import Skills from "./InfoProfile/Skills";
 import Hiring_Focus from "./InfoProfile/Hiring Focus";
-import Navbar from "../../../NavBar/Navbar";
-import MobileNavbar from "../../../NavBar/variants/MobileNavbar/MobileNavbar";
+import Navbar from "../../../../NavBar/Navbar";
 
 
-export default function RecruiterProfileMobile() {
-  
-  const { ...state } = useContext(ProfileContext);
+
+
+export default function RecruiterProfileMobile({data}) {
+
+
 
   const [open, setOpen] = useState(false);
   const [openModal, setOpenModal] = useState(false);

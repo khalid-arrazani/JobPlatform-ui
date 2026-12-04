@@ -9,8 +9,9 @@ import {
 
 import MyProfilePagejs from "./JobSeekerProfile/JobSeekerProfilePage";
 
-import RecruiterProfilePage from "./RecruiterProfile/Desktop/RecruiterProfileDesktop";
+
 import LoadingPage from "./LoadingPage";
+import RecruiterProfilePage from "./RecruiterProfile/RecruiterProfilePage";
 
 export default function ProfileDetails() {
   const [data, setData] = useState();
