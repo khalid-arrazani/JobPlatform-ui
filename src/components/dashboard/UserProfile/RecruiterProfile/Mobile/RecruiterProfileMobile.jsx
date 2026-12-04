@@ -13,7 +13,7 @@ import SocialLinksCard from "./SocialLinksCard.jsx";
 
 
 
-export default function RecruiterProfileDesktop({data}) {
+export default function RecruiterProfileMobile({data}) {
 
 
   return (
