@@ -144,7 +144,7 @@ export default function About_Me({ state , setSection ,setOpenModal }) {
               fontSize: "1.1rem",
             }}
           >
-            {state.user?.profile?.aboutMe}
+            {state?.profile?.aboutMe}
           </Typography>
         </Box>
       </Paper> )
