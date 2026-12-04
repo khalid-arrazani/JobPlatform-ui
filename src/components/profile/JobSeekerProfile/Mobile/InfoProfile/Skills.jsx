@@ -30,7 +30,7 @@ export default function Skills({ state, setSection ,setOpenModal }) {
 
             boxSizing: "border-box",
             border: "1px dashed #ddd",
-            mb: 13,
+            mb: 20,
           }}
         >
           <Box
