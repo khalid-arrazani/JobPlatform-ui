@@ -19,7 +19,7 @@ export default function About_Me({ state , setSection ,setOpenModal }) {
   }
   return (
     <>
-     {state.user?.profile?.aboutMe ?
+     {state?.profile?.aboutMe ?
      (<Paper
         elevation={0}
         sx={{

@@ -25,7 +25,7 @@ export default function More_Info({ state, setSection, setOpenModal }) {
         }}
       >
         {/* Professional Title */}
-        {state.user?.profile?.professionalTitle?.length > 0 && 
+        {state?.user?.profile?.professionalTitle?.length > 0 && 
         <Box
           sx={{
             width: "100%",
@@ -89,7 +89,7 @@ export default function More_Info({ state, setSection, setOpenModal }) {
                 fontSize: "0.8rem",
               }}
             >
-               {state.user?.profile?.professionalTitle?.join(" - ")}
+               {state?.user?.profile?.professionalTitle?.join(" - ")}
             </Typography>
           </Box>
         </Box>}
@@ -247,7 +247,7 @@ export default function More_Info({ state, setSection, setOpenModal }) {
         </Box>
 
         {/* Languages */}
-        {state.user?.profile?.languages?.length > 0 &&
+        {state?.user?.profile?.languages?.length > 0 &&
         <Box
           sx={{
             width: "100%",
@@ -343,7 +343,7 @@ export default function More_Info({ state, setSection, setOpenModal }) {
                 width: "17rem",
               }}
             >
-               {state.user?.profile?.languages.join(" - ")}
+               {state?.user?.profile?.languages.join(" - ")}
            
             </Typography>
           </Box>

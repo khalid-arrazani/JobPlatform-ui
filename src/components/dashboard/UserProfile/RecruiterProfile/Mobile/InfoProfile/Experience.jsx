@@ -21,7 +21,7 @@ export default function Experience({ state, setSection, setOpenModal }) {
 
   return (
     <>
-      {state.user?.profile?.experiences?.length >= 1 ? (
+      {state?.profile?.experiences?.length >= 1 ? (
         <Paper
           elevation={0}
           sx={{
@@ -129,7 +129,7 @@ export default function Experience({ state, setSection, setOpenModal }) {
             </Button>
           </Box>
 
-          {state.user?.profile?.experiences?.map((ex) => (
+          {state?.profile?.experiences?.map((ex) => (
             <>
               <Divider />
 

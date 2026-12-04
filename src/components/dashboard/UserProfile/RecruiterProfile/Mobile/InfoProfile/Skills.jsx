@@ -19,7 +19,7 @@ export default function Skills({ state, setSection ,setOpenModal }) {
   }
   return (
     <>
-      {state.user?.profile?.skills?.length >= 1 ? (
+      {state?.profile?.skills?.length >= 1 ? (
         <Paper
           elevation={0}
           sx={{
@@ -139,7 +139,7 @@ export default function Skills({ state, setSection ,setOpenModal }) {
             }}
           >
             {/* Skllis map */}
-            {state.user?.profile?.skills?.map((s) => (
+            {state?.profile?.skills?.map((s) => (
               <>
                 <Chip
                   label={s}

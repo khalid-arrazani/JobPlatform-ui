@@ -8,13 +8,13 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
   };
 
   const hasHiringFocus =
-    state.user?.profile?.hiring_Focus.jobCategoriesList.length > 0 ||
-    state.user?.profile?.hiring_Focus.rolesList.length > 0 ||
-    state.user?.profile?.hiring_Focus.experienceLevelsList.length > 0 ||
-    state.user?.profile?.hiring_Focus.employmentTypesList.length > 0 ||
-    state.user?.profile?.hiring_Focus.workArrangementsList.length > 0 ||
-    state.user?.profile?.hiring_Focus.preferredSkillsList.length > 0 ||
-    state.user?.profile?.hiring_Focus.aboutHiringfocus.trim() !== "";
+    state?.profile?.hiring_Focus.jobCategoriesList.length > 0 ||
+    state?.profile?.hiring_Focus.rolesList.length > 0 ||
+    state?.profile?.hiring_Focus.experienceLevelsList.length > 0 ||
+    state?.profile?.hiring_Focus.employmentTypesList.length > 0 ||
+    state?.profile?.hiring_Focus.workArrangementsList.length > 0 ||
+    state?.profile?.hiring_Focus.preferredSkillsList.length > 0 ||
+    state?.profile?.hiring_Focus.aboutHiringfocus.trim() !== "";
 
   return (
     <>
@@ -149,7 +149,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
             }}
           >
             {/* Job categories */}
-            {state.user?.profile?.hiring_Focus.jobCategoriesList.length > 0 && (
+            {state?.profile?.hiring_Focus.jobCategoriesList.length > 0 && (
               <Box
                 sx={{
                   width: "100%",
@@ -238,7 +238,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
                       flexWrap: "wrap",
                     }}
                   >
-                    {state.user?.profile?.hiring_Focus.jobCategoriesList.map(
+                    {state?.profile?.hiring_Focus.jobCategoriesList.map(
                       (label) => (
                         <Chip
                           label={label}
@@ -259,7 +259,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
             )}
 
             {/* Role */}
-            {state.user?.profile?.hiring_Focus.rolesList.length > 0 && (
+            {state?.profile?.hiring_Focus.rolesList.length > 0 && (
               <Box
                 sx={{
                   width: "100%",
@@ -376,7 +376,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
                       flexWrap: "wrap",
                     }}
                   >
-                    {state.user?.profile?.hiring_Focus.rolesList.map(
+                    {state?.profile?.hiring_Focus.rolesList.map(
                       (label) => (
                         <Chip
                           label={label}
@@ -397,7 +397,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
             )}
 
             {/* Experience Levels */}
-            {state.user?.profile?.hiring_Focus.experienceLevelsList.length >
+            {state?.profile?.hiring_Focus.experienceLevelsList.length >
               0 && (
               <Box
                 sx={{
@@ -468,7 +468,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
                       flexWrap: "wrap",
                     }}
                   >
-                    {state.user?.profile?.hiring_Focus.experienceLevelsList.map((label)=>(
+                    {state?.profile?.hiring_Focus.experienceLevelsList.map((label)=>(
                   
                     
                     <Chip
@@ -488,7 +488,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
             )}
 
             {/* Employment Types */}
-            {state.user?.profile?.hiring_Focus.employmentTypesList.length >
+            {state?.profile?.hiring_Focus.employmentTypesList.length >
               0 && (
               <Box
                 sx={{
@@ -559,7 +559,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
                       gap: 0.5,
                       flexWrap: "wrap",
                     }}
-                  >{state.user?.profile?.hiring_Focus.employmentTypesList.map((label)=>(
+                  >{state?.profile?.hiring_Focus.employmentTypesList.map((label)=>(
                     <Chip
                       label={label}
                       sx={{
@@ -578,7 +578,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
             )}
 
             {/* Work Arrangements */}
-            {state.user?.profile?.hiring_Focus.workArrangementsList.length >
+            {state?.profile?.hiring_Focus.workArrangementsList.length >
               0 && (
               <Box
                 sx={{
@@ -650,7 +650,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
                       flexWrap: "wrap",
                     }}
                   >
-                    {state.user?.profile?.hiring_Focus.workArrangementsList.map((label)=>(
+                    {state?.profile?.hiring_Focus.workArrangementsList.map((label)=>(
                     <Chip
                       label={label}
                       sx={{
@@ -669,7 +669,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
             )}
 
             {/* Preferred Skills */}
-            {state.user?.profile?.hiring_Focus.preferredSkillsList.length >
+            {state?.profile?.hiring_Focus.preferredSkillsList.length >
               0 && (
               <Box
                 sx={{
@@ -750,7 +750,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
                     }}
                   >
                      
-                     {state.user?.profile?.hiring_Focus.preferredSkillsList.map((label)=>(
+                     {state?.profile?.hiring_Focus.preferredSkillsList.map((label)=>(
 
 
             
@@ -771,7 +771,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
             )}
 
             {/* About My hiring focus */}
-            {state.user?.profile?.hiring_Focus.aboutHiringfocus.trim() !==
+            {state?.profile?.hiring_Focus.aboutHiringfocus.trim() !==
               "" && (
               <Box
                 sx={{
@@ -852,7 +852,7 @@ export default function Hiring_Focus({ state, setSection, setOpenModal }) {
                         fontWeight: 600,
                       }}
                     >
-                      {state.user?.profile?.hiring_Focus.aboutHiringfocus}
+                      {state?.profile?.hiring_Focus.aboutHiringfocus}
                     </Typography>
                   </Box>
                 </Box>

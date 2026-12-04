@@ -19,7 +19,7 @@ export default function Education({ state , setSection ,setOpenModal}) {
   }
   return (
     <>
-      {state.user?.profile?.education?.length >= 1 ? (
+      {state?.profile?.education?.length >= 1 ? (
         <Paper
           elevation={0}
           sx={{
@@ -104,7 +104,7 @@ export default function Education({ state , setSection ,setOpenModal}) {
             </Button>
           </Box>
 
-          {state.user?.profile?.education?.map((ex) => (
+          {state?.profile?.education?.map((ex) => (
             <>
                <Divider />
 

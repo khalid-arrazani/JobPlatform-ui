@@ -9,7 +9,7 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Info({ state, setSection ,setOpenModal }) {
+export default function Info({ state  }) {
  
   return (
     <>
@@ -30,7 +30,7 @@ export default function Info({ state, setSection ,setOpenModal }) {
             color: "#040407e9",
           }}
         >
-          {state.user?.profile?.fullName}
+          {state?.profile?.fullName}
         </Typography>
 
         <Typography
@@ -41,7 +41,7 @@ export default function Info({ state, setSection ,setOpenModal }) {
             color: "#040510c7",
           }}
         >
-          {state.user?.profile?.headline}
+          {state?.profile?.headline}
         </Typography>
         <Typography
           sx={{
@@ -52,7 +52,7 @@ export default function Info({ state, setSection ,setOpenModal }) {
             mt: 0.5,
           }}
         >
-          {state.user?.profile?.location}
+          {state?.profile?.location}
         </Typography>
 
         <Typography
@@ -64,7 +64,7 @@ export default function Info({ state, setSection ,setOpenModal }) {
             mt: 0.5,
           }}
         >
-          {state.user?.profile?.userId?.email ||null}
+          {state?.profile?.userId?.email ||null}
         </Typography>
 
       </Box>
