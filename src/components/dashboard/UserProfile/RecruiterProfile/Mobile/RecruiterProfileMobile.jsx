@@ -30,7 +30,7 @@ import Navbar from "../../../NavBar/Navbar";
 import MobileNavbar from "../../../NavBar/variants/MobileNavbar/MobileNavbar";
 
 
-export default function JobSeekerProfileMobile() {
+export default function RecruiterProfileMobile() {
   const { ...state } = useContext(ProfileContext);
 
   const [open, setOpen] = useState(false);
