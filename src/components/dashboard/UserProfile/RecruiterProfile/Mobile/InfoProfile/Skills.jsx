@@ -25,12 +25,10 @@ export default function Skills({ state, setSection ,setOpenModal }) {
           sx={{
             borderRadius: "1rem",
             p: "1rem",
-
             width: "100%",
-
             boxSizing: "border-box",
             border: "1px dashed #ddd",
-            mb: 13,
+            mb: 20,
           }}
         >
           <Box
@@ -170,7 +168,7 @@ export default function Skills({ state, setSection ,setOpenModal }) {
 
             boxSizing: "border-box",
             border: "1px dashed #ddd",
-            mb: 13,
+            mb: 20,
           }}
         >
           <Box
