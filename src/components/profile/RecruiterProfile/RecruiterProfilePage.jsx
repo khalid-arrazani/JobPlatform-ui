@@ -7,7 +7,8 @@ import useMediaQuery from "@mui/material/useMediaQuery";
 import RecruiterProfileDesktop from "./Desktop/RecruiterProfiledesktop";
 import { useProfile } from "../../../logic/context/profileContext";
 import { getMeR } from "../../../logic/api/profile/GetMe";
-import JobSeekerProfileMobile from "./Mobile/JobSeekerProfileMobile";
+
+import RecruiterProfileMobile from "./Mobile/RecruiterProfileMobile";
 export default function MyProfileR() {
 
   const { dispatch } = useProfile();
@@ -49,7 +50,7 @@ export default function MyProfileR() {
 
   return (
     <>
-     {isMobile &&  <JobSeekerProfileMobile/>}
+     {isMobile &&  <RecruiterProfileMobile/>}
          
          {!isMobile &&  <RecruiterProfileDesktop/>}
     
