@@ -10,11 +10,10 @@ import {
 
 
 import { Button} from "@mui/material";
-import MainList from "./mainList";
+
 import { useContext, useState } from "react";
 
-import EditInfoModal from "./Edit Profile Info/EditInfoModal";
-import UploadProfilePhoto from "./UploadProfilePhoto";
+
 
 import Info from "./InfoProfile/Info";
 import More_Info from "./InfoProfile/More Info";
@@ -33,15 +32,8 @@ import Navbar from "../../../../NavBar/Navbar";
 export default function RecruiterProfileMobile({data}) {
 
 
-
-  const [open, setOpen] = useState(false);
-  const [openModal, setOpenModal] = useState(false);
-  const [section , setSection] = useState("Profile")
-
-  const onClose = () => {
-    setOpen(false);
-    setOpenModal(false);
-  };
+ console.log(data);
+ 
 
   return (
     <>
@@ -95,7 +87,7 @@ export default function RecruiterProfileMobile({data}) {
                 alignItems: "center",
               }}
             >
-              <UploadProfilePhoto />
+           
               
 
               {/* open edit info modal */}
@@ -112,9 +104,9 @@ export default function RecruiterProfileMobile({data}) {
                   display: "flex",
                   gap: 1,
                 }}
-                onClick={() => {
-                  setOpenModal(true);
-                }}
+                // onClick={() => {
+                //   setOpenModal(true);
+                // }}
               >
                 Edit Info
                 <svg
@@ -138,36 +130,35 @@ export default function RecruiterProfileMobile({data}) {
                 </svg>
               </Button>
 
-              {/* modal edit info */}
-              <EditInfoModal setOpen={setOpenModal} open={openModal} section={section} setSection={setSection} />
+
             </Box>
           </Box>
 
           {/* lower */}
           <Box sx={{ width: "100%", boxSizing: "border-box", px: 2 }}>
             {/* Info */}
-            <Info state={state} />
+            <Info state={data} />
 
             {/* more info */}
-            <More_Info state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <More_Info state={data} />
 
             {/* Hiring_Focus */}
-            <Hiring_Focus  state={state} setSection={setSection} setOpenModal={setOpenModal} />
+            <Hiring_Focus  state={data} />
 
             {/* About me */}
-            <About_Me state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <About_Me state={data} />
 
             {/* Experience */}
-            <Experience state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <Experience state={data} />
 
             {/* Education */}
-            <Education state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <Education state={data} />
 
             {/* Social Links */}
-            <Social_Links state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <Social_Links state={data} />
 
             {/* Skills */}
-            <Skills state={state} setSection={setSection} setOpenModal={setOpenModal}/>
+            <Skills state={data} />
 
           </Box>
 
