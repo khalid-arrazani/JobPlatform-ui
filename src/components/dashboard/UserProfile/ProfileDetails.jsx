@@ -21,6 +21,9 @@ export default function ProfileDetails() {
     fetchUser();
   }, []);
 
+
+  
+
   const fetchUser = async () => {
     setLoading(true);
     try {
