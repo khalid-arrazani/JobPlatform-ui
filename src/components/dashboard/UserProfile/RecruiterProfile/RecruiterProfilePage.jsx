@@ -14,8 +14,6 @@ export default function RecruiterProfilePage({data}) {
   return (
     <>
     <RecruiterProfileMobile data={data} />
-   
-       
     </>
   );
 }
