@@ -5,7 +5,7 @@ import {
 } from "@mui/material";
 
 
-export default function Info({ state,  }) {
+export default function Info({ state }) {
  
   return (
     <>

@@ -1,9 +1,7 @@
 import {
   Box,
   Typography,
-  Avatar,
-  IconButton,
-  Drawer,
+ 
   Chip,
   Paper,
   Button,
@@ -12,11 +10,8 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Education({ state , setSection ,setOpenModal}) {
-  const onClick = ()=>{
-    setSection("Education");
-    setOpenModal(true)
-  }
+export default function Education({ state}) {
+
   return (
     <>
       {state?.profile?.education.length >= 1 ? (

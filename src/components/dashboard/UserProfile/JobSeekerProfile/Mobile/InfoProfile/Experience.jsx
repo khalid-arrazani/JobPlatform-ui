@@ -12,11 +12,8 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Experience({ state , setSection ,setOpenModal}) {
-  const onClick = ()=>{
-    setSection("Experience");
-    setOpenModal(true)
-  }
+export default function Experience({ state}) {
+ 
   return (
     <>
       {state?.profile?.experience.length >= 1 ? (

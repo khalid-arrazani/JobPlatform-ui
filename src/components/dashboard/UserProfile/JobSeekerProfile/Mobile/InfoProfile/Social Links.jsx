@@ -244,11 +244,11 @@ const Icons = {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Social_Links({ state ,}) {
+export default function Social_Links({ state }) {
  
   return (
     <>
-      {state?.profile?.socialLinks.length >= 1 ? (
+      {state?.profile?.socialLinks?.length >= 1 ? (
         <Paper
           elevation={0}
           sx={{
@@ -433,7 +433,7 @@ export default function Social_Links({ state ,}) {
                         color: "#02000fba",
                       }}
                     >
-                      {link.platform}
+                      {link?.platform}
                     </Typography>
                     <Typography
                       sx={{
@@ -449,14 +449,14 @@ export default function Social_Links({ state ,}) {
                         overflowWrap: "anywhere",
                       }}
                     >
-                      {link.url.slice(0, 20)}
-                      {link.url.length > 20 ? "..." : null}
+                      {link?.url.slice(0, 20)}
+                      {link?.url.length > 20 ? "..." : null}
                     </Typography>
                   </Box>
 
                   <IconButton
                     component="a"
-                    href={link.url}
+                    href={link?.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     sx={{

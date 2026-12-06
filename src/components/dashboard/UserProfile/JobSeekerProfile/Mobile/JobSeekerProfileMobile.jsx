@@ -1,13 +1,6 @@
-import { Box } from "@mui/material";
+import { Avatar, Box } from "@mui/material";
 
 
-import { Button } from "@mui/material";
-
-import { useContext, useState } from "react";
-
-import EditInfoModal from "./Edit Profile Info/EditInfoModal";
-import UploadProfilePhoto from "./UploadProfilePhoto";
-import { ProfileContext } from "../../../../logic/context/profileContext";
 import Info from "./InfoProfile/Info";
 import More_Info from "./InfoProfile/More Info";
 
@@ -72,7 +65,33 @@ export default function JobSeekerProfileMobile({data}) {
               }}
             >
              
+           {/* Upload */}
+              <Box
+                sx={{
+                  bgcolor: "#fffcfc",
+                  height: "7rem",
+                  width: "7rem",
+                  borderRadius: "50%",
+                  position: "absolute",
+                  top: "-2.8rem",
+                  ml: "0.5rem",
+                  border: "solid 1px #fff",
+                  boxSizing: "border-box",
+                }}
+              >
+                {/* Avatar */}
+                <Avatar
+                  src={data?.profile?.ProfileImage?.url}
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    border: "4px solid white",
+                    boxSizing: "border-box",
+                  }}
+                />
 
+                
+              </Box>
               
 
              
@@ -81,7 +100,7 @@ export default function JobSeekerProfileMobile({data}) {
 
           {/* lower */}
           <Box sx={{ width: "100%", boxSizing: "border-box", px: 2 }}>
-            
+
             {/* Info */}
             <Info state={data} />
 

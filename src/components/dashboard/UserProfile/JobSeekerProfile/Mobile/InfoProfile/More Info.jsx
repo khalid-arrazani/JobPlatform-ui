@@ -9,7 +9,7 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function More_Info({ state, }) {
+export default function More_Info({ state}) {
  
   return (
     <>
@@ -88,7 +88,7 @@ export default function More_Info({ state, }) {
                 fontSize: "0.8rem",
               }}
             >
-              {state?.profile.aboutMe?.availability}
+              {state?.profile?.aboutMe?.availability}
             </Typography>
           </Box>
         </Box>
@@ -282,7 +282,7 @@ export default function More_Info({ state, }) {
                 fontSize: "0.8rem",
               }}
             >
-              {state?.profile.aboutMe?.experienceLevel}
+              {state?.profile?.aboutMe?.experienceLevel}
             </Typography>
           </Box>
         </Box>
@@ -368,7 +368,7 @@ export default function More_Info({ state, }) {
                 fontSize: "0.8rem",
               }}
             >
-              {state?.profile.aboutMe?.preferredJobType}
+              {state?.profile?.aboutMe?.preferredJobType}
             </Typography>
           </Box>
         </Box>
@@ -469,8 +469,8 @@ export default function More_Info({ state, }) {
                 width: "17rem",
               }}
             >
-              {state?.profile.aboutMe?.languages?.join(" - ")}
-              {state?.profile.aboutMe?.languages?.length >= 1 ? null : "Unknown" }
+              {state?.profile?.aboutMe?.languages?.join(" - ")}
+              {state?.profile?.aboutMe?.languages?.length >= 1 ? null : "Unknown" }
             </Typography>
           </Box>
         </Box>

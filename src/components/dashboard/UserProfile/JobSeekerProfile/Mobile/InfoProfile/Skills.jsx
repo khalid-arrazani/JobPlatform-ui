@@ -12,11 +12,8 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Skills({ state, setSection ,setOpenModal }) {
-  const onClick = ()=>{
-    setSection("Skills");
-    setOpenModal(true)
-  }
+export default function Skills({ state }) {
+  
   return (
     <>
       {state?.profile?.skills.length >= 1 ? (
@@ -241,7 +238,7 @@ export default function Skills({ state, setSection ,setOpenModal }) {
             </Box>
 
             <Button
-             onClick={onClick}
+   
               sx={{
                 textTransform: "none",
                 fontWeight: 600,
@@ -311,8 +308,7 @@ export default function Skills({ state, setSection ,setOpenModal }) {
 
             <Button
               startIcon={<AddIcon />}
-              onClick={onClick}
-
+ 
               sx={{
                 textTransform: "none",
                 fontWeight: 400,

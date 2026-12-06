@@ -12,7 +12,7 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function About_Me({ state  }) {
+export default function About_Me({ state }) {
   
   return (
     <>
@@ -298,7 +298,7 @@ export default function About_Me({ state  }) {
           </Typography>
 
           <Button
-          onClick={onClick}
+  
             startIcon={<AddIcon />}
             sx={{
               textTransform: "none",
