@@ -1,19 +1,8 @@
-import {
-  Box,
-  Typography,
-  Avatar,
-  IconButton,
-  Drawer,
-} from "@mui/material";
+import { Box, Typography, Avatar, IconButton, Drawer } from "@mui/material";
 
-
-
-
-import { Button} from "@mui/material";
+import { Button } from "@mui/material";
 
 import { useContext, useState } from "react";
-
-
 
 import Info from "./InfoProfile/Info";
 import More_Info from "./InfoProfile/More Info";
@@ -26,14 +15,8 @@ import Skills from "./InfoProfile/Skills";
 import Hiring_Focus from "./InfoProfile/Hiring Focus";
 import Navbar from "../../../../NavBar/Navbar";
 
-
-
-
-export default function RecruiterProfileMobile({data}) {
-
-
- console.log(data);
- 
+export default function RecruiterProfileMobile({ data }) {
+  console.log(data);
 
   return (
     <>
@@ -46,8 +29,6 @@ export default function RecruiterProfileMobile({data}) {
           flexDirection: "column",
         }}
       >
-        
-
         {/* Content */}
         <Box
           sx={{
@@ -87,12 +68,33 @@ export default function RecruiterProfileMobile({data}) {
                 alignItems: "center",
               }}
             >
-           
-              
+              {/* Upload */}
+              <Box
+                sx={{
+                  bgcolor: "#fffcfc",
+                  height: "7rem",
+                  width: "7rem",
+                  borderRadius: "50%",
+                  position: "absolute",
+                  top: "-2.8rem",
+                  ml: "0.5rem",
+                  border: "solid 1px #fff",
+                  boxSizing: "border-box",
+                }}
+              >
+                {/* Avatar */}
+                <Avatar
+                  src={data?.profile?.ProfileImage?.url}
+                  sx={{
+                    width: "100%",
+                    height: "100%",
+                    border: "4px solid white",
+                    boxSizing: "border-box",
+                  }}
+                />
 
-              
-
-
+                
+              </Box>
             </Box>
           </Box>
 
@@ -105,7 +107,7 @@ export default function RecruiterProfileMobile({data}) {
             <More_Info state={data} />
 
             {/* Hiring_Focus */}
-            <Hiring_Focus  state={data} />
+            <Hiring_Focus state={data} />
 
             {/* About me */}
             <About_Me state={data} />
@@ -121,13 +123,8 @@ export default function RecruiterProfileMobile({data}) {
 
             {/* Skills */}
             <Skills state={data} />
-
           </Box>
-
         </Box>
-        
-
-
       </Box>
     </>
   );
