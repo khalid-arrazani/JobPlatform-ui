@@ -343,7 +343,7 @@ export default function More_Info({ state, setSection, setOpenModal }) {
                 width: "17rem",
               }}
             >
-               {state?.user?.profile?.languages.join(" - ")}
+               {state?.profile?.languages.join(" - ")}
            
             </Typography>
           </Box>
