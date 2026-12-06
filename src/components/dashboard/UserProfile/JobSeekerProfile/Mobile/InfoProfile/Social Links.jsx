@@ -244,14 +244,11 @@ const Icons = {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Social_Links({ state , setSection ,setOpenModal}) {
-  const onClick = ()=>{
-    setSection("Social Links");
-    setOpenModal(true)
-  }
+export default function Social_Links({ state ,}) {
+ 
   return (
     <>
-      {state.user?.profile?.socialLinks.length >= 1 ? (
+      {state?.profile?.socialLinks.length >= 1 ? (
         <Paper
           elevation={0}
           sx={{
@@ -335,7 +332,7 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
             </Box>
 
             <Button
-             onClick={onClick}
+         
               sx={{
                 textTransform: "none",
                 fontWeight: 600,
@@ -373,7 +370,7 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
               boxSizing: "border-box",
             }}
           >
-            {state.user?.profile?.socialLinks?.map((link) => {
+            {state?.profile?.socialLinks?.map((link) => {
               const icone =
                 link.platform == "Instagram"
                   ? Icons.instagram
@@ -591,7 +588,7 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
             </Box>
 
             <Button
-              onClick={onClick}
+           
               sx={{
                 textTransform: "none",
                 fontWeight: 600,
@@ -662,7 +659,7 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
 
             <Button
               startIcon={<AddIcon />}
-              onClick={onClick}
+           
 
               sx={{
                 textTransform: "none",

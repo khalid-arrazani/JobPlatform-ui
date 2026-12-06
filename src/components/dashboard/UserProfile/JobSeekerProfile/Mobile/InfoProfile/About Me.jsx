@@ -12,14 +12,11 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function About_Me({ state , setSection ,setOpenModal }) {
-  const onClick = ()=>{
-    setSection("About me");
-    setOpenModal(true)
-  }
+export default function About_Me({ state  }) {
+  
   return (
     <>
-     {state.user?.profile?.aboutMe?.about ?
+     {state?.profile?.aboutMe?.about ?
      (<Paper
         elevation={0}
         sx={{
@@ -102,7 +99,7 @@ export default function About_Me({ state , setSection ,setOpenModal }) {
           </Box>
 
           <Button
-            onClick={onClick}
+            
             sx={{
               textTransform: "none",
               fontWeight: 600,
@@ -144,7 +141,7 @@ export default function About_Me({ state , setSection ,setOpenModal }) {
               fontSize: "1.1rem",
             }}
           >
-            {state.user?.profile?.aboutMe?.about}
+            {state?.profile?.aboutMe?.about}
           </Typography>
         </Box>
       </Paper> )
@@ -231,7 +228,7 @@ export default function About_Me({ state , setSection ,setOpenModal }) {
           </Box>
 
           <Button
-            onClick={onClick}
+      
             sx={{
               textTransform: "none",
               fontWeight: 600,

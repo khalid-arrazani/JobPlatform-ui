@@ -9,11 +9,8 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function More_Info({ state, setSection ,setOpenModal }) {
-  const onClick = ()=>{
-    setSection("About me");
-    setOpenModal(true)
-  }
+export default function More_Info({ state, }) {
+ 
   return (
     <>
       <Box
@@ -91,7 +88,7 @@ export default function More_Info({ state, setSection ,setOpenModal }) {
                 fontSize: "0.8rem",
               }}
             >
-              {state.user?.profile.aboutMe?.availability}
+              {state?.profile.aboutMe?.availability}
             </Typography>
           </Box>
         </Box>
@@ -285,7 +282,7 @@ export default function More_Info({ state, setSection ,setOpenModal }) {
                 fontSize: "0.8rem",
               }}
             >
-              {state.user?.profile.aboutMe?.experienceLevel}
+              {state?.profile.aboutMe?.experienceLevel}
             </Typography>
           </Box>
         </Box>
@@ -371,7 +368,7 @@ export default function More_Info({ state, setSection ,setOpenModal }) {
                 fontSize: "0.8rem",
               }}
             >
-              {state.user?.profile.aboutMe?.preferredJobType}
+              {state?.profile.aboutMe?.preferredJobType}
             </Typography>
           </Box>
         </Box>
@@ -472,8 +469,8 @@ export default function More_Info({ state, setSection ,setOpenModal }) {
                 width: "17rem",
               }}
             >
-              {state.user?.profile.aboutMe?.languages?.join(" - ")}
-              {state.user?.profile.aboutMe?.languages?.length >= 1 ? null : "Unknown" }
+              {state?.profile.aboutMe?.languages?.join(" - ")}
+              {state?.profile.aboutMe?.languages?.length >= 1 ? null : "Unknown" }
             </Typography>
           </Box>
         </Box>
