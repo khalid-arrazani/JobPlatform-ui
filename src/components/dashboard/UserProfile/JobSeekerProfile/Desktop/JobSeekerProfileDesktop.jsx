@@ -14,7 +14,7 @@ import EmptyExperienceCard from "./ExperienceEmptyCard.jsx";
 import EducationCard from "./EducationCard.jsx";
 import EmptyEducationCard from "./EducationEmptyCard.jsx";
 
-import SocialLinksCard from "./SocialLinksCard";
+import SocialLinksCard from "./SocialLinksCard.jsx";
 import EmptySocialLinksCard from "./SocialLinksEmptyCard.jsx";
 
 
@@ -22,10 +22,10 @@ import EmptySocialLinksCard from "./SocialLinksEmptyCard.jsx";
 
 
 
-export default function MyProfilePagejs({data}) {
+export default function JobSeekerProfileDesktop({data}) {
 
 
- console.log(data);
+ 
 
   return (
     <>

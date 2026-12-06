@@ -7,11 +7,12 @@ import {
   BringProfileByIdR,
 } from "../../../logic/api/profile/GetMe";
 
-import MyProfilePagejs from "./JobSeekerProfile/JobSeekerProfilePage";
+ 
 
 
 import LoadingPage from "./LoadingPage";
 import RecruiterProfilePage from "./RecruiterProfile/RecruiterProfilePage";
+import JoobSeekerProfilePage from "./JobSeekerProfile/JoobSeekerProfilePage";
 
 export default function ProfileDetails() {
   const [data, setData] = useState();
@@ -47,7 +48,7 @@ export default function ProfileDetails() {
       {loading ? (
         <LoadingPage />
       ) : Role == "jobSeeker" ? (
-        <MyProfilePagejs data={data} />
+        <JoobSeekerProfilePage data={data} />
       ) : Role == "recruiter" ? (
         <RecruiterProfilePage data={data} />
       ) : null}
