@@ -1,4 +1,4 @@
-import { Box } from "@mui/material";
+import { Box,Button } from "@mui/material";
 
 import spinner from "../../../../assets/spinner.json";
 import { Player } from "@lottiefiles/react-lottie-player";
@@ -13,8 +13,12 @@ import CompanyStatistics from "./CompanyStatistics";
 import OpenPositionsCard from "./OpenPositionsCard ";
 import Owner from "./Owner";
 
+import { useNavigate  } from "react-router-dom";
+import KeyboardBackspaceIcon from "@mui/icons-material/KeyboardBackspace";
+
 export default function CompanyDetailsMobile() {
   const { ...state } = useCompany();
+    const navigate = useNavigate();
 
   return (
     <>
@@ -52,6 +56,44 @@ export default function CompanyDetailsMobile() {
             px: "6px",
           }}
         >
+           <Box
+              sx={{
+
+                width: "100%",
+                 
+                display:"flex",
+                height:"fit-content",boxSizing:"border-box"
+               
+              }}
+            >
+              <Button
+                startIcon={<KeyboardBackspaceIcon sx={{width:"0.8rem"}} />}
+                onClick={() => navigate(-1)}
+                sx={{
+                  textTransform: "none",
+                  fontWeight: 600,
+                  color: "#ae2eb0ec",
+                  borderRadius: "12px",
+                  px: 1.5,
+
+                  mb: 0.8,
+                  ml: 1.5,
+                  transition: "all 0.2s ease",
+
+                  "&:hover": {
+                    backgroundColor: "rgba(139, 92, 246, 0.08)",
+                    color: "#f02bf3dc",
+                    transform: "translateX(-3px)",
+                  },
+                  display: "flex",
+                  alignContent: "center",
+                  fontSize:"0.78rem"
+                }}
+              >
+                Go Back
+              </Button>
+
+            </Box>
           {/* top side or Company Card or  Header   */}
           <CompanyHeader CompanyInfo={state.CompanyDetails?.company} />
 

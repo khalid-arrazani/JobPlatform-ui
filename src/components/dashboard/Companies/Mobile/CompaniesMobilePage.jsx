@@ -8,9 +8,11 @@ import CardFilterAndSearch from "./CardFilterAndSearch";
 import { GetAllCompanies } from "../../../../logic/api/company/Company";
 import { useEffect, useState } from "react";
 
-import { Box } from "@mui/material";
+import { Box, Button } from "@mui/material";
 import LoadingList from "./LoadingList";
 
+import { useNavigate  } from "react-router-dom";
+import KeyboardBackspaceIcon from "@mui/icons-material/KeyboardBackspace";
 export default function CompaniesMobilePage() {
   const [companies, setCompanies] = useState(null);
   const [loading, setLoading] = useState(false);
@@ -19,7 +21,7 @@ export default function CompaniesMobilePage() {
     search: "",
     page: "",
   });
-
+  const navigate = useNavigate();
   const [search, setSearch] = useState("");
 
   const FetchCompanies = async () => {
@@ -70,6 +72,7 @@ export default function CompaniesMobilePage() {
           minHeight: 0,flexDirection:"column"
         }}
       >
+         
          
         <Box
           sx={{
