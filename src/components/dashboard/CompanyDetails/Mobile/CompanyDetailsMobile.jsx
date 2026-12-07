@@ -56,43 +56,7 @@ export default function CompanyDetailsMobile() {
             px: "6px",
           }}
         >
-           <Box
-              sx={{
-
-                width: "100%",
-                 
-                display:"flex",
-                height:"fit-content",boxSizing:"border-box"
-               
-              }}
-            >
-              <Button
-                startIcon={<KeyboardBackspaceIcon sx={{width:"0.8rem"}} />}
-                onClick={() => navigate(-1)}
-                sx={{
-                  textTransform: "none",
-                  fontWeight: 600,
-                  color: "#ae2eb0ec",
-                  borderRadius: "5px",
-                 
-                  ml: 1.5,
-                  transition: "all 0.2s ease",
-
-                  "&:hover": {
-                    backgroundColor: "rgba(139, 92, 246, 0.08)",
-                    color: "#f02bf3dc",
-                    transform: "translateX(-3px)",
-                  },
-                  display: "flex",
-                  alignContent: "center",
-                  fontSize:"0.98rem",my:0.8,bgcolor:"#ffffffad",fontFamily:"monospace",
-                  px:2
-                }}
-              >
-                Go Back
-              </Button>
-
-            </Box>
+          
 
 
           {/* top side or Company Card or  Header   */}
