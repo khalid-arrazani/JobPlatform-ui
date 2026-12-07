@@ -76,7 +76,7 @@ export default function CompanyDetailsMobile() {
                   borderRadius: "12px",
                   px: 1.5,
 
-                  mb: 0.8,
+                  
                   ml: 1.5,
                   transition: "all 0.2s ease",
 
@@ -94,6 +94,8 @@ export default function CompanyDetailsMobile() {
               </Button>
 
             </Box>
+
+
           {/* top side or Company Card or  Header   */}
           <CompanyHeader CompanyInfo={state.CompanyDetails?.company} />
 
