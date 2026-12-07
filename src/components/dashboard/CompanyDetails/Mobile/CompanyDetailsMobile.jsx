@@ -73,10 +73,8 @@ export default function CompanyDetailsMobile() {
                   textTransform: "none",
                   fontWeight: 600,
                   color: "#ae2eb0ec",
-                  borderRadius: "12px",
-                  px: 1.5,
-
-                  
+                  borderRadius: "5px",
+                 
                   ml: 1.5,
                   transition: "all 0.2s ease",
 
@@ -87,7 +85,7 @@ export default function CompanyDetailsMobile() {
                   },
                   display: "flex",
                   alignContent: "center",
-                  fontSize:"0.78rem"
+                  fontSize:"0.98rem",my:0.8,bgcolor:"#ffffffad",fontFamily:"monospace",
                 }}
               >
                 Go Back
