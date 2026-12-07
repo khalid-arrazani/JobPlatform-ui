@@ -86,6 +86,7 @@ export default function CompanyDetailsMobile() {
                   display: "flex",
                   alignContent: "center",
                   fontSize:"0.98rem",my:0.8,bgcolor:"#ffffffad",fontFamily:"monospace",
+                  px:2
                 }}
               >
                 Go Back
