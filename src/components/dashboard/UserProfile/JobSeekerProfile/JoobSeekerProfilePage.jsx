@@ -1,5 +1,6 @@
 import JobSeekerProfileDesktop from "./Desktop/JobSeekerProfileDesktop";
 import JobSeekerProfileMobile from "./Mobile/JobSeekerProfileMobile";
+import { useMediaQuery } from "@mui/material";
 
 
 
@@ -11,12 +12,12 @@ import JobSeekerProfileMobile from "./Mobile/JobSeekerProfileMobile";
 
 
 export default function JoobSeekerProfilePage({data}) {
-
+const isMobile = useMediaQuery("(max-width:600px)");
 
   return (
     <>
-    
-    <JobSeekerProfileMobile  data={data}  />
+    {isMobile ?<JobSeekerProfileMobile  data={data}  /> : <JobSeekerProfileDesktop  data={data}  />}
+     
     </>
   );
 }
