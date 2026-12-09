@@ -7,6 +7,7 @@ import HiringFocusCard from "./HiringFocusCard.jsx";
 import QuickStatsCard from "./QuickStatsCard.jsx";
 import SocialLinksCard from "./SocialLinksCard.jsx";
 import Experience from "./Experience.jsx";
+import Education from "./Education.jsx";
 
 
 
@@ -57,6 +58,7 @@ export default function RecruiterProfileDesktop({data}) {
             
             <HiringFocusCard state={data}  />
             <QuickStatsCard data={data} />
+            <Education data={data} />
 
 
           </div>
