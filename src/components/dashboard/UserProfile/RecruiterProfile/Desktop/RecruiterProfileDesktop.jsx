@@ -42,7 +42,7 @@ export default function RecruiterProfileDesktop({data}) {
             <Experience state={data}  />
 
 
-            <SocialLinksCard data={data} />
+            <SocialLinksCard state={data} />
 
 
     
