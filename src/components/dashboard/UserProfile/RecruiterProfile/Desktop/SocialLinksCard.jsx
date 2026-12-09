@@ -343,11 +343,13 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
             sx={{
               pt: "1rem",
               display: "flex",
-              flexDirection: "column",
+               
               alignItems: "center",
               textAlign: "center",
               gap: 2,
               boxSizing: "border-box",
+              flexWrap:"wrap",
+              justifyContent:"space-evenly"
             }}
           >
             {state?.profile?.socialLinks?.map((link) => {
@@ -367,7 +369,7 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
               return (
                 <Box
                   sx={{
-                    width: "100%",
+                    width: "48%",
                     height: "auto",
                     bgcolor: "#edf6fe98",
                     borderRadius: "10px",
@@ -383,8 +385,8 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
                 >
                   <Box
                     sx={{
-                      height: "3rem",
-                      width: "3rem",
+                      height: "1.5rem",
+                      width: "1.5rem",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -397,7 +399,7 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
                   <Box
                     sx={{
                       height: "auto",
-                      width: "60%",
+                      width: "100%",
                       display: "flex",
                       flexDirection: "column",
                       alignItems: "flex-start",
@@ -440,8 +442,8 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
                     target="_blank"
                     rel="noopener noreferrer"
                     sx={{
-                      height: "3rem",
-                      width: "3rem",
+                      height: "2.5rem",
+                      width: "2.5rem",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -482,6 +484,7 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
                 </Box>
               );
             })}
+            
           </Box>
         </Paper>
       ) : (
