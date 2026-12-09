@@ -52,7 +52,7 @@ export default function RecruiterProfileDesktop({data}) {
           >
      
             
-            <HiringFocusCard data={data}  />
+            <HiringFocusCard state={data}  />
             <QuickStatsCard data={data} />
 
 
