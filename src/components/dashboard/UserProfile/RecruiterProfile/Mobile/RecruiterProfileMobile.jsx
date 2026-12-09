@@ -1,8 +1,6 @@
 import { Box, Typography, Avatar, IconButton, Drawer } from "@mui/material";
 
-import { Button } from "@mui/material";
 
-import { useContext, useState } from "react";
 
 import Info from "./InfoProfile/Info";
 import More_Info from "./InfoProfile/More Info";
@@ -13,10 +11,10 @@ import Education from "./InfoProfile/Education";
 import Social_Links from "./InfoProfile/Social Links";
 import Skills from "./InfoProfile/Skills";
 import Hiring_Focus from "./InfoProfile/Hiring Focus";
-import Navbar from "../../../../NavBar/Navbar";
+
 
 export default function RecruiterProfileMobile({ data }) {
-  console.log(data);
+
 
   return (
     <>

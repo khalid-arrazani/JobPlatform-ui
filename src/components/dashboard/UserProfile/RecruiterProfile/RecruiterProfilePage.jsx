@@ -1,7 +1,7 @@
 import RecruiterProfileDesktop from "./Desktop/RecruiterProfileDesktop";
 import RecruiterProfileMobile from "./Mobile/RecruiterProfileMobile";
 
-
+import { useMediaQuery } from "@mui/material";
 
 
 
@@ -9,11 +9,13 @@ import RecruiterProfileMobile from "./Mobile/RecruiterProfileMobile";
 
 
 export default function RecruiterProfilePage({data}) {
+const isMobile = useMediaQuery("(max-width:600px)");
 
 
   return (
     <>
-    <RecruiterProfileMobile data={data} />
+    {isMobile ?<RecruiterProfileMobile  data={data}  /> : <RecruiterProfileDesktop  data={data}  />}
+ 
     </>
   );
 }
