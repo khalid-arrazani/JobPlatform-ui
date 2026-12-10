@@ -7,6 +7,7 @@ import QuickStatsCard from "./QuickStatsCard.jsx";
 import SocialLinksCard from "./SocialLinksCard.jsx";
 import Experience from "./Experience.jsx";
 import Education from "./Education.jsx";
+import Skills from "./Skills.jsx";
 
 export default function RecruiterProfileDesktop({ data }) {
   return (
@@ -25,10 +26,12 @@ export default function RecruiterProfileDesktop({ data }) {
               width: "50%",
             }}
           >
-            
+
             <AboutMeCard state={data} />
             <Experience state={data} />
             <SocialLinksCard state={data} />
+            <Skills state={data} />
+
 
           </div>
 
