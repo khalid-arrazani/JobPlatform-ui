@@ -3,7 +3,7 @@ import "./ProfileRecruiter.css";
 import Header from "./header.jsx";
 import AboutMeCard from "./AboutMeCard.jsx";
 import HiringFocusCard from "./HiringFocusCard.jsx";
-import QuickStatsCard from "./QuickStatsCard.jsx";
+ 
 import SocialLinksCard from "./SocialLinksCard.jsx";
 import Experience from "./Experience.jsx";
 import Education from "./Education.jsx";
@@ -13,11 +13,12 @@ export default function RecruiterProfileDesktop({ data }) {
   return (
     <>
       <div className="par1">
+        
         <div style={{ height: "25vh" }}>
           <Header data={data} />
         </div>
 
-        <div style={{ height: "maxContent", display: "flex", padding: 20 }}>
+        <div style={{  display: "flex", padding: 20 }}>
           <div
             style={{
               display: "flex",
