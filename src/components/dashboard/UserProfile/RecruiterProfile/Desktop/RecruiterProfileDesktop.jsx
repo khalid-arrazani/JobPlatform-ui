@@ -13,7 +13,6 @@ export default function RecruiterProfileDesktop({ data }) {
   return (
     <>
       <div className="par1">
-        
         <div style={{ height: "25vh" }}>
           <Header data={data} />
         </div>
