@@ -41,7 +41,7 @@ export default function RecruiterProfileDesktop({ data }) {
             }}
           >
             <HiringFocusCard state={data} />
-            <QuickStatsCard data={data} />
+ 
             <Education data={data} />
             <Skills state={data} />
           </div>

@@ -244,25 +244,26 @@ const Icons = {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Social_Links({ state , setSection ,setOpenModal}) {
-  const onClick = ()=>{
+export default function Social_Links({ state, setSection, setOpenModal }) {
+  const onClick = () => {
     setSection("Social Links");
-    setOpenModal(true)
-  }
+    setOpenModal(true);
+  };
   return (
     <>
       {state?.profile?.socialLinks.length >= 1 ? (
         <Paper
           elevation={0}
           sx={{
-             width: "95%",
-        borderRadius: "1rem",
-        p: "1rem",
-        background: "#fff",
-        boxShadow: "0 0.4rem 1.5rem rgba(0,0,0,0.06)",
-        mx: 1,
-        mt: 1,
-        mb:1,boxSizing:"border-box"
+            width: "95%",
+            borderRadius: "1rem",
+            p: "1rem",
+            background: "#fff",
+            boxShadow: "0 0.4rem 1.5rem rgba(0,0,0,0.06)",
+            mx: 1,
+            mt: 1,
+         
+            boxSizing: "border-box",
           }}
         >
           <Box
@@ -333,8 +334,6 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
                 Social Links
               </Typography>
             </Box>
-
-            
           </Box>
 
           <Divider />
@@ -343,13 +342,13 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
             sx={{
               pt: "1rem",
               display: "flex",
-               
+
               alignItems: "center",
               textAlign: "center",
               gap: 2,
               boxSizing: "border-box",
-              flexWrap:"wrap",
-              justifyContent:"space-evenly"
+              flexWrap: "wrap",
+              justifyContent: "space-evenly",
             }}
           >
             {state?.profile?.socialLinks?.map((link) => {
@@ -484,7 +483,6 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
                 </Box>
               );
             })}
-            
           </Box>
         </Paper>
       ) : (
@@ -492,13 +490,14 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
           elevation={0}
           sx={{
             width: "95%",
-        borderRadius: "1rem",
-        p: "1rem",
-        background: "#fff",
-        boxShadow: "0 0.4rem 1.5rem rgba(0,0,0,0.06)",
-        mx: 1,
-        mt: 1,
-        mb:1,boxSizing:"border-box"
+            borderRadius: "1rem",
+            p: "1rem",
+            background: "#fff",
+            boxShadow: "0 0.4rem 1.5rem rgba(0,0,0,0.06)",
+            mx: 1,
+            mt: 1,
+            mb: 1,
+            boxSizing: "border-box",
           }}
         >
           <Box
@@ -569,8 +568,6 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
                 Social Links
               </Typography>
             </Box>
-
-           
           </Box>
 
           <Divider />
@@ -604,8 +601,6 @@ export default function Social_Links({ state , setSection ,setOpenModal}) {
               Add your LinkedIn, GitHub, portfolio, Twitter, or other
               professional links to help employers learn more about you.
             </Typography>
-
-           
           </Box>
         </Paper>
       )}

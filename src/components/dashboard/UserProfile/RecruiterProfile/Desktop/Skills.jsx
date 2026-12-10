@@ -139,14 +139,15 @@ export default function Skills({ state, setSection, setOpenModal }) {
         <Paper
           elevation={0}
           sx={{
+            width: "95%",
             borderRadius: "1rem",
             p: "1rem",
-
-            width: "100%",
-
-            boxSizing: "border-box",
-            border: "1px dashed #ddd",
-            mb: 20,
+            background: "#fff",
+            boxShadow: "0 0.4rem 1.5rem rgba(0,0,0,0.06)",
+            mx: 1,
+            mt: 1,
+            mb: 1,
+            boxSizing: "border-box",py:"5rem"
           }}
         >
           <Box
