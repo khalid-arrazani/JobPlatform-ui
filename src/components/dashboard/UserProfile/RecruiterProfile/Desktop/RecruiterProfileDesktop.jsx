@@ -1,7 +1,6 @@
 import "./ProfileRecruiter.css";
 
 import Header from "./header.jsx";
-import RecruiterStatsCard from "./RecruiterStatsCard.jsx";
 import AboutMeCard from "./AboutMeCard.jsx";
 import HiringFocusCard from "./HiringFocusCard.jsx";
 import QuickStatsCard from "./QuickStatsCard.jsx";
@@ -9,21 +8,12 @@ import SocialLinksCard from "./SocialLinksCard.jsx";
 import Experience from "./Experience.jsx";
 import Education from "./Education.jsx";
 
-
-
-
-
-
-
-export default function RecruiterProfileDesktop({data}) {
-
-
+export default function RecruiterProfileDesktop({ data }) {
   return (
     <>
-   
       <div className="par1">
         <div style={{ height: "25vh" }}>
-          <Header data={data}  />
+          <Header data={data} />
         </div>
 
         <div style={{ height: "maxContent", display: "flex", padding: 20 }}>
@@ -35,18 +25,11 @@ export default function RecruiterProfileDesktop({data}) {
               width: "50%",
             }}
           >
-            <AboutMeCard data={data} />
-
-
-            <RecruiterStatsCard data={data} />
-
-            <Experience state={data}  />
-
-
+            
+            <AboutMeCard state={data} />
+            <Experience state={data} />
             <SocialLinksCard state={data} />
 
-
-    
           </div>
 
           <div
@@ -54,13 +37,9 @@ export default function RecruiterProfileDesktop({data}) {
               width: "50%",
             }}
           >
-     
-            
-            <HiringFocusCard state={data}  />
+            <HiringFocusCard state={data} />
             <QuickStatsCard data={data} />
             <Education data={data} />
-
-
           </div>
         </div>
       </div>
