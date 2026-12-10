@@ -13,10 +13,7 @@ import {
 import AddIcon from "@mui/icons-material/Add";
 
 export default function Education({ state , setSection ,setOpenModal}) {
-  const onClick = ()=>{
-    setSection("Education");
-    setOpenModal(true)
-  }
+ 
   return (
     <>
       {state?.profile?.education?.length >= 1 ? (
@@ -471,6 +468,7 @@ export default function Education({ state , setSection ,setOpenModal}) {
               flexDirection: "column",
               alignItems: "center",
               textAlign: "center",
+              py:"5rem"
             }}
           >
             <Typography
