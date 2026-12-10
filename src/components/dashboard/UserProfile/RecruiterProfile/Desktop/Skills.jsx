@@ -12,11 +12,11 @@ import {
 
 import AddIcon from "@mui/icons-material/Add";
 
-export default function Skills({ state, setSection ,setOpenModal }) {
-  const onClick = ()=>{
+export default function Skills({ state, setSection, setOpenModal }) {
+  const onClick = () => {
     setSection("Skills");
-    setOpenModal(true)
-  }
+    setOpenModal(true);
+  };
   return (
     <>
       {state?.profile?.skills?.length >= 1 ? (
@@ -24,14 +24,14 @@ export default function Skills({ state, setSection ,setOpenModal }) {
           elevation={0}
           sx={{
             width: "95%",
-        borderRadius: "1rem",
-        p: "1rem",
-        background: "#fff",
-        boxShadow: "0 0.4rem 1.5rem rgba(0,0,0,0.06)",
-        mx: 1,
-        mt: 1,
-        mb:1,boxSizing:"border-box"
-          
+            borderRadius: "1rem",
+            p: "1rem",
+            background: "#fff",
+            boxShadow: "0 0.4rem 1.5rem rgba(0,0,0,0.06)",
+            mx: 1,
+            mt: 1,
+            mb: 1,
+            boxSizing: "border-box",
           }}
         >
           <Box
@@ -100,8 +100,6 @@ export default function Skills({ state, setSection ,setOpenModal }) {
                 Skills
               </Typography>
             </Box>
-
-          
           </Box>
 
           <Divider sx={{ mb: 1.5 }} />
@@ -217,8 +215,6 @@ export default function Skills({ state, setSection ,setOpenModal }) {
                 Skills
               </Typography>
             </Box>
-
-           
           </Box>
 
           <Divider />
@@ -251,8 +247,6 @@ export default function Skills({ state, setSection ,setOpenModal }) {
             >
               Add your skills to showcase your strengths and expertise.
             </Typography>
-
-        
           </Box>
         </Paper>
       )}
