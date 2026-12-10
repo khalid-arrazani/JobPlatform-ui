@@ -30,7 +30,7 @@ export default function RecruiterProfileDesktop({ data }) {
             <AboutMeCard state={data} />
             <Experience state={data} />
             <SocialLinksCard state={data} />
-            <Skills state={data} />
+            
 
 
           </div>
@@ -43,6 +43,7 @@ export default function RecruiterProfileDesktop({ data }) {
             <HiringFocusCard state={data} />
             <QuickStatsCard data={data} />
             <Education data={data} />
+            <Skills state={data} />
           </div>
         </div>
       </div>
