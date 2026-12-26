@@ -27,9 +27,9 @@ export default function Header({data}) {
           position: "relative",
           overflow: "hidden",
           boxShadow: "0 0.3rem 1rem rgba(0,0,0,0.12)",
-          p: " 5.5rem",
+          p: " 2rem",
           mt: 1,
-          height: "100%",
+          height: "fit-content",
         }}
       >
         {/* BACKGROUND SHAPE */}

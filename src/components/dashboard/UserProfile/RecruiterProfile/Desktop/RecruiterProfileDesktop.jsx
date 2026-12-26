@@ -1,5 +1,15 @@
 import "./ProfileRecruiter.css";
 
+
+import {
+  Box,
+  Typography,
+ 
+  Paper,
+
+  Divider,
+} from "@mui/material";
+
 import Header from "./header.jsx";
 import AboutMeCard from "./AboutMeCard.jsx";
 import HiringFocusCard from "./HiringFocusCard.jsx";
@@ -12,18 +22,20 @@ import Skills from "./Skills.jsx";
 export default function RecruiterProfileDesktop({ data }) {
   return (
     <>
-      <div className="par1">
-        <div style={{ height: "25vh" }}>
+
+      <Box sx={{height:"auto" ,overflow:'auto' }}  >
+        <div style={{ height: "fit-content" }}>
           <Header data={data} />
         </div>
 
-        <div style={{  display: "flex", padding: 20 }}>
+        <Box sx={{ display: "flex" ,width:'100%'  ,boxSizing:"border-box", mt:2,bgcolor:"#ddf"}}>
           <div
             style={{
               display: "flex",
               flexDirection: "column",
               alignItems: "end",
               width: "50%",
+             
             }}
           >
 
@@ -37,7 +49,7 @@ export default function RecruiterProfileDesktop({ data }) {
 
           <div
             style={{
-              width: "50%",
+              width: "50%", 
             }}
           >
             <HiringFocusCard state={data} />
@@ -45,8 +57,10 @@ export default function RecruiterProfileDesktop({ data }) {
             <Education data={data} />
             <Skills state={data} />
           </div>
-        </div>
-      </div>
+        </Box>
+
+
+      </Box>
     </>
   );
 }

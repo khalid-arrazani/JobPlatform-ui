@@ -2,6 +2,7 @@
 .par1 {
 width: 100vw;
 overflow: auto;
+height:fit-content;
 }
 
 ::-webkit-scrollbar {
