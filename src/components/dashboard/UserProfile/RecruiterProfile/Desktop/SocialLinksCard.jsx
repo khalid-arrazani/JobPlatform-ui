@@ -245,10 +245,7 @@ const Icons = {
 import AddIcon from "@mui/icons-material/Add";
 
 export default function Social_Links({ state, setSection, setOpenModal }) {
-  const onClick = () => {
-    setSection("Social Links");
-    setOpenModal(true);
-  };
+ 
   return (
     <>
       {state?.profile?.socialLinks.length >= 1 ? (
