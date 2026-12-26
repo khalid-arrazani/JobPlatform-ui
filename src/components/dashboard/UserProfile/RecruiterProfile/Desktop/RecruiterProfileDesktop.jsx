@@ -28,7 +28,7 @@ export default function RecruiterProfileDesktop({ data }) {
           <Header data={data} />
         </div>
 
-        <Box sx={{ display: "flex" ,width:'100%'  ,boxSizing:"border-box", mt:2,bgcolor:"#ddf"}}>
+        <Box sx={{ display: "flex" ,width:'100%'  ,boxSizing:"border-box", mt:2}}>
           <div
             style={{
               display: "flex",
