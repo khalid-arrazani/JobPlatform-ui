@@ -23,7 +23,7 @@ export default function RecruiterProfileDesktop({ data }) {
   return (
     <>
 
-      <Box sx={{height:"auto" ,overflow:'auto' }}  >
+      <Box sx={{height:"auto" ,overflow:'auto',boxSizing:"border-box" }}  >
         <div style={{ height: "fit-content" }}>
           <Header data={data} />
         </div>
