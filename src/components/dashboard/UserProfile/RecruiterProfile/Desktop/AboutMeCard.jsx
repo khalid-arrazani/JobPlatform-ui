@@ -10,6 +10,7 @@ import {
 
 
 export default function About_Me({ state }) {
+  console.log(state);
  
   return (
     <>
