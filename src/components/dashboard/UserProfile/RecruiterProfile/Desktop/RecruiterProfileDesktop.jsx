@@ -6,10 +6,10 @@ import Header from "./header.jsx";
 import AboutMeCard from "./AboutMeCard.jsx";
 import HiringFocusCard from "./HiringFocusCard.jsx";
 
-import SocialLinksCard from "./SocialLinksCard.jsx";
 import Experience from "./Experience.jsx";
 import Education from "./Education.jsx";
 import Skills from "./Skills.jsx";
+import Social_Links from "./SocialLinksCard.jsx";
 
 export default function RecruiterProfileDesktop({ data }) {
   return (
@@ -49,7 +49,7 @@ export default function RecruiterProfileDesktop({ data }) {
             <HiringFocusCard state={data} />
 
             <Education data={data} />
-            <SocialLinksCard state={data} />
+            <Social_Links state={data} />
           </div>
         </Box>
       </Box>

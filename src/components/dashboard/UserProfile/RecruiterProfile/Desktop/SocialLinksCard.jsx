@@ -242,7 +242,7 @@ const Icons = {
   ),
 };
 
-export default function Social_Links({ state, setSection, setOpenModal }) {
+export default function Social_Links({ state,  }) {
  
   return (
     <>
